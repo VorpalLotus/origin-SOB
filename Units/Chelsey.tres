@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="UnitD2" load_steps=28 format=3 uid="uid://dr3dgehttvaaf"]
+
+[ext_resource type="Script" uid="uid://cyyta8yj4wxpb" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2.gd" id="1_kbbnn"]
+[ext_resource type="Script" uid="uid://bish1u7uapx4n" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitResorces/UnitCharmHeartsTemplate.gd" id="1_l6e6e"]
+[ext_resource type="Script" uid="uid://u7gdti0qhynr" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitResorces/UnitIdentityTemplate.gd" id="2_2geji"]
+[ext_resource type="Texture2D" uid="uid://l1fxreohepf6" path="res://Artworkandresorces/Tedd.png" id="2_pwurm"]
+[ext_resource type="Script" uid="uid://cewjssfves1og" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/JobUnitTemplate.gd" id="3_pwurm"]
+[ext_resource type="Script" uid="uid://dm3hrf6e8tcbh" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitAITemplate.gd" id="4_huxek"]
+[ext_resource type="Script" uid="uid://c4inprlbpjmoi" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitRomanceTemplate.gd" id="5_0cmu6"]
+[ext_resource type="SpriteFrames" uid="uid://dr8t151o3unto" path="res://Animations/Movement/Chelsey.tres" id="5_m6hbg"]
+[ext_resource type="SpriteFrames" uid="uid://dessem0r16hue" path="res://Animations/Combat/ChelseyCasting.tres" id="6_qaa4a"]
+[ext_resource type="Script" uid="uid://cprukykm0sdgi" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/ActiveAbility.gd" id="7_apu5i"]
+[ext_resource type="SpriteFrames" uid="uid://cpey8tr4257is" path="res://Animations/Charm/ChelseyCharm.tres" id="7_dmaep"]
+[ext_resource type="Resource" uid="uid://bw1xb5d2m1wpt" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/InGameAbilities/Active/Fire_Bolt.tres" id="8_fger4"]
+[ext_resource type="Script" uid="uid://l6xmvom2diwo" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/PassiveAbilities.gd" id="9_w438i"]
+[ext_resource type="Script" uid="uid://p0xx8smfi7fq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitStartingAbilitiesTemplate.gd" id="10_achuh"]
+[ext_resource type="Script" uid="uid://p113spu0v400" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitStatsTemplate.gd" id="11_2x253"]
+[ext_resource type="Resource" uid="uid://dtl2xf3sens10" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/InGameAbilities/Active/EverMothersSubmission.tres" id="11_fhshp"]
+[ext_resource type="Resource" uid="uid://disl0vu1sv4pb" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/InGameAbilities/Active/EyesOftheVoid.tres" id="12_um4vg"]
+[ext_resource type="Resource" uid="uid://npgiyh4yvsnk" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/InGameAbilities/Passive/PassiveSpeed.tres" id="12_wbj8f"]
+[ext_resource type="Resource" uid="uid://dcfhwpokhmuhv" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/InGameAbilities/Active/heal.tres" id="13_bh43f"]
+[ext_resource type="Resource" uid="uid://cpb1eixoiwp8g" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/InGameAbilities/Passive/PassiveMagic.tres" id="14_m6hbg"]
+
+[sub_resource type="Resource" id="Resource_wbj8f"]
+script = ExtResource("4_huxek")
+ai_type = "defensive"
+retreat_hp_threshold = 1
+uses_abilities = true
+metadata/_custom_type_script = "uid://dm3hrf6e8tcbh"
+
+[sub_resource type="Resource" id="Resource_q41xt"]
+script = ExtResource("1_l6e6e")
+starting_hearts = 5
+max_hearts = 7
+heart_capacity = 14
+initial_heart_exp = 0.0
+heart_bonus_from_traits = 0
+heart_regen_rate = 0.0
+charm_specialization = false
+metadata/_custom_type_script = "uid://bish1u7uapx4n"
+
+[sub_resource type="Resource" id="Resource_53xiy"]
+script = ExtResource("2_2geji")
+unit_title = "chelsey"
+portrait = ExtResource("2_pwurm")
+icon = ExtResource("2_pwurm")
+unit_name = "FoxGirl"
+is_recruitable = true
+always_recruited = true
+recruit_on_battle_end = false
+sprite_frames = ExtResource("5_m6hbg")
+sprite_frames_action = ExtResource("6_qaa4a")
+sprite_frames_charm = ExtResource("7_dmaep")
+bloodline_id = "curio"
+metadata/_custom_type_script = "uid://u7gdti0qhynr"
+
+[sub_resource type="Resource" id="Resource_2iii6"]
+script = ExtResource("3_pwurm")
+job_id = "magi"
+metadata/_custom_type_script = "uid://cewjssfves1og"
+
+[sub_resource type="Resource" id="Resource_3bnv5"]
+script = ExtResource("5_0cmu6")
+orientation = 3
+has_penis = false
+has_vagina = true
+penis_size = 0.0
+genital_depth = 7.8
+stamina = 0.5
+is_monogamous = false
+is_bonded_pair = false
+is_bonded_group = false
+represents_characters = Array[String]([])
+tags = Array[String]([])
+personal_preferences = Array[Resource]([])
+beauty_type = "cute"
+personality_type = "playful"
+metadata/_custom_type_script = "uid://c4inprlbpjmoi"
+
+[sub_resource type="Resource" id="Resource_868in"]
+script = ExtResource("10_achuh")
+learned_active_abilities = Array[ExtResource("7_apu5i")]([ExtResource("8_fger4"), ExtResource("11_fhshp"), ExtResource("12_um4vg"), ExtResource("13_bh43f")])
+learned_passive_abilities = Array[ExtResource("9_w438i")]([ExtResource("12_wbj8f"), ExtResource("14_m6hbg")])
+equipped_active_abilities = Array[ExtResource("7_apu5i")]([ExtResource("8_fger4"), ExtResource("11_fhshp"), ExtResource("12_um4vg"), ExtResource("13_bh43f")])
+equipped_passive_abilities = Array[ExtResource("9_w438i")]([ExtResource("12_wbj8f")])
+metadata/_custom_type_script = "uid://p0xx8smfi7fq"
+
+[sub_resource type="Resource" id="Resource_qaa4a"]
+script = ExtResource("11_2x253")
+base_stats = {
+"defense": 3,
+"ego": 2,
+"hp": 4,
+"intellect": 4,
+"luck": 1,
+"magica": 5,
+"movement": 4,
+"power": 1,
+"speed": 5
+}
+growth_rates = {
+"defense": 0.3,
+"ego": 0.3,
+"hp": 0.5,
+"intellect": 1.0,
+"luck": 0.1,
+"magica": 1.0,
+"movement": 0,
+"power": 0.3,
+"speed": 0.2
+}
+base_vision_range = 3
+base_detection_range = 2
+metadata/_custom_type_script = "uid://p113spu0v400"
+
+[resource]
+script = ExtResource("1_kbbnn")
+unit_id = "Chelsey"
+name = "Chelsey"
+faction = "player"
+control_mode = "player"
+template_version = "1.0"
+footprint_size = Vector2i(1, 1)
+sprite_resolution = "standard"
+stats_template = SubResource("Resource_qaa4a")
+identity_component = SubResource("Resource_53xiy")
+job_component = SubResource("Resource_2iii6")
+romance_component = SubResource("Resource_3bnv5")
+starting_abilities = SubResource("Resource_868in")
+ai_component = SubResource("Resource_wbj8f")
+charm_hearts_template = SubResource("Resource_q41xt")
+metadata/_custom_type_script = "uid://cyyta8yj4wxpb"

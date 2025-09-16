@@ -1,0 +1,491 @@
+[gd_scene load_steps=63 format=4 uid="uid://dext0lmj6errl"]
+
+[ext_resource type="Script" uid="uid://bwahf4e7pckew" path="res://MajorSystems/MapSystems/BattleMap.gd" id="1_uqxg8"]
+[ext_resource type="Script" uid="uid://dfgk1xe4k17l6" path="res://MajorSystems/DeploymentSystem/DeploymentArea.gd" id="3_yyyl1"]
+[ext_resource type="Script" uid="uid://n8rg13c336fk" path="res://MajorSystems/BattleSystems.CombatSystem/TileMapGrid.gd" id="4_di2eu"]
+[ext_resource type="Texture2D" uid="uid://ccat4kwh644tl" path="res://Texture/Tiles/Forest.png" id="5_1k4j6"]
+[ext_resource type="Texture2D" uid="uid://c8t25g1038smn" path="res://Texture/Tiles/Grass.png" id="6_05f5y"]
+[ext_resource type="Texture2D" uid="uid://c7stmwdmr1mwu" path="res://Artworkandresorces/animatedSprites/testingbackdrop.png" id="7_lwbi5"]
+[ext_resource type="Script" uid="uid://clppk8wh6eojs" path="res://Animations/BattleAnimtationManager.gd" id="9_by7v0"]
+[ext_resource type="Script" uid="uid://pc2inlkbce8c" path="res://Scripts/story/storymap/CameraController.gd" id="13_mv5ls"]
+[ext_resource type="Script" uid="uid://bu050tnbhtmyc" path="res://MajorSystems/TilesandMovement/HighlightManager.gd" id="17_4mo7w"]
+[ext_resource type="Script" uid="uid://c51e56p441jh3" path="res://MajorSystems/TilesandMovement/TileManager.gd" id="17_tysm8"]
+[ext_resource type="PackedScene" uid="uid://cmojcujim2c7y" path="res://scenes/BaseGameUnitNode.tscn" id="19_lwbi5"]
+[ext_resource type="Script" uid="uid://c128u0dsj85wf" path="res://MajorSystems/BattleSystems.CombatSystem/CombatSystem.gd" id="20_3mf6q"]
+[ext_resource type="Script" uid="uid://cucj6qc16ptfp" path="res://MajorSystems/BattleSystems.CombatSystem/battle_turn_manager.gd" id="20_cf6h7"]
+[ext_resource type="Script" uid="uid://b3h6o7g23bl22" path="res://MajorSystems/BattleSystems.CombatSystem/damage_manager.gd" id="20_ngg1c"]
+[ext_resource type="Script" uid="uid://dovwno01luuoo" path="res://MajorSystems/BattleSystems.CombatSystem/combat_ui_manager.gd" id="22_dp66y"]
+[ext_resource type="Script" uid="uid://bfx837fhcdmk1" path="res://scenes/Maps/movement_action_handler.gd" id="22_jsh75"]
+[ext_resource type="Script" uid="uid://b71hp0rfyv164" path="res://MajorSystems/TilesandMovement/TileEffects.gd" id="22_lwbi5"]
+[ext_resource type="Script" uid="uid://mb4ibiu3g3gv" path="res://scenes/Maps/victory_manager.gd" id="22_w7e5o"]
+[ext_resource type="Script" uid="uid://d3y528h8oho1j" path="res://scenes/Maps/effects_manager.gd" id="23_by7v0"]
+[ext_resource type="Script" uid="uid://b8x41ebovfeuc" path="res://MajorSystems/Systems/EXPSystem.gd" id="23_ykxv7"]
+[ext_resource type="AudioStream" uid="uid://dbgk3fdiivej0" path="res://Artworkandresorces/Sounds/MusicBG/Waltz Primordial .mp3" id="24_e07j2"]
+[ext_resource type="Script" uid="uid://cx5k7xi811vx4" path="res://scenes/Maps/passiveabilitymanager.gd" id="24_ee6ol"]
+[ext_resource type="Script" uid="uid://dwgim11q41uis" path="res://MajorSystems/BattleSystems.CombatSystem/StatusEffectsManager.gd" id="24_on2bf"]
+[ext_resource type="Script" uid="uid://bryi8d3j6c13r" path="res://Artworkandresorces/Sounds/scriptsforsound/BattleAudioController.gd" id="25_xwyvj"]
+[ext_resource type="Script" uid="uid://q7rbwe2p022s" path="res://MajorSystems/BattleSystems.CombatSystem/battle_event_bus.gd" id="25_ykxv7"]
+[ext_resource type="Script" uid="uid://bg76ahyr1vgls" path="res://MajorSystems/BattleSystems.CombatSystem/BattleRegistry.gd" id="26_4mo7w"]
+[ext_resource type="Script" uid="uid://dfuoktkcljlpv" path="res://MajorSystems/BattleSystems.CombatSystem/Gridmapoverlay.gd" id="27_ct8ul"]
+[ext_resource type="Script" uid="uid://hoks36dje10f" path="res://scenes/Maps/BattleButton.gd" id="27_dcwj8"]
+[ext_resource type="AudioStream" uid="uid://cngnsdg5st3bb" path="res://Artworkandresorces/Sounds/MusicBG/Rains Will Fall.mp3" id="27_e07j2"]
+[ext_resource type="Script" uid="uid://ccqb6fx3cc8et" path="res://MajorSystems/DeploymentSystem/DeploymentSystem.gd" id="27_xwyvj"]
+[ext_resource type="Script" uid="uid://fq5gfs0g80fy" path="res://MajorSystems/BattleSystems.CombatSystem/unit_sprite_service.gd" id="28_e07j2"]
+[ext_resource type="Script" uid="uid://cxojcheqy01il" path="res://scenes/Maps/unified_viusal_spawner.gd" id="29_fwhbw"]
+[ext_resource type="Script" uid="uid://di37muo1ujs74" path="res://scenes/Maps/enemy_spawner.gd" id="30_fwhbw"]
+[ext_resource type="Resource" uid="uid://by8x4ewjxvwej" path="res://Units/Void_01.tres" id="35_by7v0"]
+[ext_resource type="Script" uid="uid://b8tc62wlq661d" path="res://scenes/Maps/enemy_spawn_point.gd" id="36_ngg1c"]
+[ext_resource type="Theme" uid="uid://ducyxolh8a4f6" path="res://Artworkandresorces/uiThemes/UIPopupmenu.tres" id="37_m8oo3"]
+[ext_resource type="Script" uid="uid://bit6ooub6iex6" path="res://scenes/Maps/player_deployment.gd" id="39_by7v0"]
+[ext_resource type="Script" uid="uid://c7o2leddvipfw" path="res://scenes/Maps/unit_viusal_controller.gd" id="39_ee6ol"]
+[ext_resource type="Script" uid="uid://42supr4v6pbv" path="res://scenes/Maps/zonetotile_tranlation.gd" id="39_lvoes"]
+[ext_resource type="Script" uid="uid://b65bl0wasxeqo" path="res://scenes/Maps/battle_loading_coordinator.gd" id="40_ee6ol"]
+[ext_resource type="Script" uid="uid://bglg38qyhebis" path="res://scenes/Maps/action_controller.gd" id="41_lvoes"]
+[ext_resource type="Script" uid="uid://2d6x3vieg8oy" path="res://scenes/Maps/unit_action_controller.gd" id="41_on642"]
+[ext_resource type="Script" uid="uid://csmid4j6popsa" path="res://scenes/Maps/player_turn_coordinator.gd" id="43_hopht"]
+[ext_resource type="Script" uid="uid://xqsv48f1sala" path="res://scenes/Maps/enemy_turn_coordinator.gd" id="46_ag7dp"]
+[ext_resource type="Script" uid="uid://d03phbc3qm58d" path="res://scenes/Maps/enemy_ai.gd" id="47_ys5t3"]
+[ext_resource type="Script" uid="uid://ydt0mnojgujr" path="res://scenes/Maps/persistent_datamanager.gd" id="50_hqjxr"]
+[ext_resource type="Script" uid="uid://ddrxxiv31wvmp" path="res://MajorSystems/UISystems/UnitActionMenuHandlers/CharmActionHandler.gd" id="51_m8oo3"]
+[ext_resource type="Script" uid="uid://dy6loiq7p53mm" path="res://MajorSystems/BondingUnits/RelationshipSystem.gd" id="52_to6sv"]
+[ext_resource type="Script" uid="uid://crb082ue37o0o" path="res://scenes/Maps/input_handler.gd" id="54_u3irc"]
+[ext_resource type="Script" uid="uid://dqkcy1ts0br40" path="res://MajorSystems/BondingUnits/TypeMatrix.gd" id="54_vuu2p"]
+[ext_resource type="Script" uid="uid://cg48wld0a73ic" path="res://MajorSystems/BondingUnits/InteractionCalculator.gd" id="55_qk08c"]
+[ext_resource type="Script" uid="uid://dp8ntgob4jljj" path="res://scenes/Maps/base_action_handler.gd" id="56_qk08c"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_05f5y"]
+resource_name = "Forest"
+texture = ExtResource("5_1k4j6")
+texture_region_size = Vector2i(256, 256)
+0:0/0 = 0
+0:0/0/custom_data_0 = "Forest"
+0:0/0/custom_data_1 = true
+0:0/0/custom_data_2 = 2
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lwbi5"]
+resource_name = "Grass"
+texture = ExtResource("6_05f5y")
+texture_region_size = Vector2i(256, 256)
+0:0/0 = 0
+0:0/0/custom_data_0 = "Grass"
+0:0/0/custom_data_1 = true
+
+[sub_resource type="TileSet" id="TileSet_3mf6q"]
+tile_size = Vector2i(256, 256)
+physics_layer_0/collision_layer = 1
+custom_data_layer_0/name = "type"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "passable"
+custom_data_layer_1/type = 1
+custom_data_layer_2/name = "defense_bonus"
+custom_data_layer_2/type = 2
+custom_data_layer_3/name = "is_healing_zone"
+custom_data_layer_3/type = 1
+custom_data_layer_4/name = "is_hazard"
+custom_data_layer_4/type = 1
+custom_data_layer_5/name = "is_objective"
+custom_data_layer_5/type = 1
+sources/1 = SubResource("TileSetAtlasSource_05f5y")
+sources/2 = SubResource("TileSetAtlasSource_lwbi5")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ykxv7"]
+texture = ExtResource("7_lwbi5")
+texture_region_size = Vector2i(1024, 1024)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_di2eu"]
+tile_size = Vector2i(1024, 1024)
+sources/0 = SubResource("TileSetAtlasSource_ykxv7")
+
+[sub_resource type="TileSet" id="TileSet_fwhbw"]
+tile_size = Vector2i(256, 256)
+custom_data_layer_0/name = "is_item"
+custom_data_layer_0/type = 24
+custom_data_layer_1/name = "is_actionable"
+custom_data_layer_1/type = 1
+custom_data_layer_2/name = "teleport"
+custom_data_layer_2/type = 24
+
+[sub_resource type="TileSet" id="TileSet_ngg1c"]
+tile_size = Vector2i(256, 256)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tysm8"]
+size = Vector2(265.25, 271.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1k4j6"]
+size = Vector2(256, 256)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sam55"]
+size = Vector2(8837, 5535.5)
+
+[node name="BattleMap" type="Node2D" node_paths=PackedStringArray("battle_events", "system_coordinator")]
+script = ExtResource("1_uqxg8")
+battle_events = NodePath("BattleEventBus")
+system_coordinator = NodePath("DeploymentCoordinator")
+
+[node name="TileGrid" type="Node2D" parent="." node_paths=PackedStringArray("terrain_layer")]
+script = ExtResource("4_di2eu")
+terrain_layer = NodePath("TerrainLayer")
+
+[node name="TerrainLayer" type="TileMapLayer" parent="TileGrid"]
+z_index = -2
+tile_map_data = PackedByteArray("AAAAAAAAAgAAAAAAAAABAAAAAgAAAAAAAAACAAAAAgAAAAAAAAAFAAAAAgAAAAAAAAAGAAAAAgAAAAAAAAAGAAEAAgAAAAAAAAAFAAEAAgAAAAAAAAAEAAEAAgAAAAAAAAAEAAAAAgAAAAAAAAADAAAAAgAAAAAAAAADAAEAAgAAAAAAAAACAAEAAgAAAAAAAAAAAAEAAgAAAAAAAAABAAEAAgAAAAAAAAAAAAIAAgAAAAAAAAABAAIAAgAAAAAAAAACAAIAAgAAAAAAAAADAAIAAgAAAAAAAAAEAAIAAgAAAAAAAAAFAAIAAgAAAAAAAAAGAAIAAgAAAAAAAAAHAAMAAgAAAAAAAAAGAAMAAgAAAAAAAAAFAAMAAgAAAAAAAAAEAAMAAgAAAAAAAAADAAMAAgAAAAAAAAACAAMAAgAAAAAAAAABAAMAAgAAAAAAAAAAAAMAAgAAAAAAAAAAAAQAAgAAAAAAAAABAAQAAgAAAAAAAAACAAQAAgAAAAAAAAAHAAAAAgAAAAAAAAAHAAIAAgAAAAAAAAAFAAQAAgAAAAAAAAAGAAQAAgAAAAAAAAAEAAQAAgAAAAAAAAADAAQAAgAAAAAAAAADAAUAAgAAAAAAAAABAAUAAgAAAAAAAAACAAUAAgAAAAAAAAAAAAUAAgAAAAAAAAAFAAUAAgAAAAAAAAAGAAUAAgAAAAAAAAAEAAUAAgAAAAAAAAAGAAYAAQAAAAAAAAAHAAYAAQAAAAAAAAAHAAcAAQAAAAAAAAAGAAcAAQAAAAAAAAAFAAcAAQAAAAAAAAAFAAYAAQAAAAAAAAAHAAUAAQAAAAAAAAAIAAUAAQAAAAAAAAAIAAcAAQAAAAAAAAAIAAYAAQAAAAAAAAAJAAYAAQAAAAAAAAAJAAUAAQAAAAAAAAAJAAcAAQAAAAAAAAAEAAcAAQAAAAAAAAADAAcAAQAAAAAAAAADAAYAAQAAAAAAAAAEAAYAAQAAAAAAAAACAAYAAQAAAAAAAAABAAYAAQAAAAAAAAABAAcAAQAAAAAAAAACAAcAAQAAAAAAAAAKAAUAAQAAAAAAAAAKAAYAAQAAAAAAAAAKAAcAAQAAAAAAAAALAAcAAQAAAAAAAAALAAYAAgAAAAAAAAALAAUAAgAAAAAAAAALAAQAAgAAAAAAAAAKAAQAAgAAAAAAAAAJAAQAAgAAAAAAAAAIAAQAAgAAAAAAAAAHAAQAAgAAAAAAAAAAAAcAAgAAAAAAAAAAAAYAAgAAAAAAAAAHAAEAAgAAAAAAAAD+/wEAAgAAAAAAAAD//wEAAgAAAAAAAAD//wAAAgAAAAAAAAD+/wAAAgAAAAAAAAD+/wIAAgAAAAAAAAD//wIAAgAAAAAAAAD//wQAAgAAAAAAAAD+/wMAAgAAAAAAAAD//wMAAgAAAAAAAAD+/wQAAgAAAAAAAAD//wYAAgAAAAAAAAD+/wYAAgAAAAAAAAD+/wUAAgAAAAAAAAD//wUAAgAAAAAAAAD//wcAAgAAAAAAAAD+/wcAAgAAAAAAAAD9/wcAAgAAAAAAAAD8/wcAAgAAAAAAAAD8/wYAAgAAAAAAAAD9/wYAAgAAAAAAAAD9/wUAAgAAAAAAAAD9/wQAAgAAAAAAAAD9/wMAAgAAAAAAAAD9/wIAAgAAAAAAAAD9/wEAAgAAAAAAAAD9/wAAAgAAAAAAAAD9////AgAAAAAAAAD9//7/AgAAAAAAAAD+//3/AgAAAAAAAAD///3/AgAAAAAAAAD///7/AgAAAAAAAAD+//7/AgAAAAAAAAD+////AgAAAAAAAAD/////AgAAAAAAAAAAAP//AgAAAAAAAAABAP//AgAAAAAAAAACAP//AgAAAAAAAAADAP//AgAAAAAAAAAEAP//AgAAAAAAAAAFAP//AgAAAAAAAAAGAP//AgAAAAAAAAAFAP7/AgAAAAAAAAAEAP7/AgAAAAAAAAADAP7/AgAAAAAAAAACAP7/AgAAAAAAAAABAP7/AgAAAAAAAAAAAP7/AgAAAAAAAAAHAP//AgAAAAAAAAAHAP7/AgAAAAAAAAAGAP7/AgAAAAAAAAAGAP3/AgAAAAAAAAAFAP3/AgAAAAAAAAAHAP3/AgAAAAAAAAAEAP3/AgAAAAAAAAADAP3/AgAAAAAAAAACAP3/AgAAAAAAAAABAP3/AgAAAAAAAAAAAP3/AgAAAAAAAAD9//3/AgAAAAAAAAD8//3/AgAAAAAAAAD8//7/AgAAAAAAAAD8////AgAAAAAAAAD8/wAAAgAAAAAAAAD8/wEAAgAAAAAAAAD8/wIAAgAAAAAAAAD8/wMAAgAAAAAAAAD8/wQAAgAAAAAAAAD8/wUAAgAAAAAAAAD8//z/AgAAAAAAAAD9//z/AgAAAAAAAAD+//z/AgAAAAAAAAD///z/AgAAAAAAAAAAAPz/AgAAAAAAAAABAPz/AgAAAAAAAAACAPz/AgAAAAAAAAADAPz/AgAAAAAAAAAEAPz/AgAAAAAAAAAFAPz/AgAAAAAAAAAGAPz/AgAAAAAAAAAHAPz/AgAAAAAAAAA=")
+tile_set = SubResource("TileSet_3mf6q")
+
+[node name="OverlayLayer" type="TileMapLayer" parent="TileGrid"]
+z_index = -11
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAABAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAACAAEAAAAAAAAAAAD//wAAAAAAAAAAAAD//wEAAAAAAAAAAAAAAP//AAAAAAAAAAABAP//AAAAAAAAAAD/////AAAAAAAAAAA=")
+tile_set = SubResource("TileSet_di2eu")
+
+[node name="EffectsLayer" type="TileMapLayer" parent="TileGrid"]
+z_index = -1
+tile_set = SubResource("TileSet_fwhbw")
+
+[node name="FogLayer" type="TileMapLayer" parent="TileGrid"]
+tile_set = SubResource("TileSet_ngg1c")
+
+[node name="Highlighter" type="TileMapLayer" parent="TileGrid"]
+
+[node name="Deployment1" type="Area2D" parent="." node_paths=PackedStringArray("tile_manager")]
+position = Vector2(400, 408)
+priority = 2
+script = ExtResource("3_yyyl1")
+id = "deployment_huge1"
+tiles = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(0, 1), Vector2i(0, 2), Vector2i(2, 1), Vector2i(1, 2), Vector2i(2, 2), Vector2i(1, 1)])
+zone_width = 3
+zone_height = 3
+tile_manager = NodePath("../TileManager")
+zone_outline_color = Color(0.136461, 0.00614406, 0.175372, 0.8)
+zone_fill_color = Color(0.313726, 0.560784, 0.282353, 0.533333)
+tile_border_color = Color(0.758242, 0, 0.310788, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Deployment1"]
+z_index = 3
+scale = Vector2(3, 3)
+shape = SubResource("RectangleShape2D_tysm8")
+one_way_collision_margin = 128.0
+debug_color = Color(0.286065, 0.57774, 0.69285, 0.42)
+
+[node name="Deployment2" type="Area2D" parent="." node_paths=PackedStringArray("tile_manager")]
+position = Vector2(1040, 272)
+priority = 1
+script = ExtResource("3_yyyl1")
+id = "DeploymentLarge1"
+tiles = Array[Vector2i]([Vector2i(3, 1), Vector2i(3, 0), Vector2i(4, 1), Vector2i(4, 0)])
+origin_tile = Vector2i(3, 0)
+zone_width = 2
+zone_height = 2
+tile_manager = NodePath("../TileManager")
+zone_outline_color = Color(0.546132, 0.743407, 0.184533, 0.8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Deployment2"]
+z_index = 1
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_tysm8")
+one_way_collision_margin = 128.0
+debug_color = Color(0.501072, 0.47418, 0.874813, 0.42)
+
+[node name="Deployment3" type="Area2D" parent="." node_paths=PackedStringArray("tile_manager")]
+position = Vector2(384, 880)
+script = ExtResource("3_yyyl1")
+id = "Deployment3"
+tiles = Array[Vector2i]([Vector2i(1, 3)])
+origin_tile = Vector2i(1, 3)
+tile_manager = NodePath("../TileManager")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Deployment3"]
+z_index = 3
+position = Vector2(0, 16)
+shape = SubResource("RectangleShape2D_1k4j6")
+one_way_collision_margin = 128.0
+debug_color = Color(0.69832, 0.45424, 0.522212, 0.42)
+
+[node name="CameraBounds" type="Area2D" parent="."]
+z_index = -3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CameraBounds"]
+z_index = -3
+position = Vector2(728, 613)
+shape = SubResource("RectangleShape2D_sam55")
+
+[node name="Camera2D" type="Camera2D" parent="." node_paths=PackedStringArray("bounds_node")]
+position = Vector2(1144, 1064)
+script = ExtResource("13_mv5ls")
+bounds_node = NodePath("../CameraBounds/CollisionShape2D")
+
+[node name="BattleAnimationManager" type="Node" parent="." node_paths=PackedStringArray("battle_registry", "tile_manager", "battle_event_bus")]
+script = ExtResource("9_by7v0")
+battle_registry = NodePath("../BattleRegistry")
+tile_manager = NodePath("../TileManager")
+battle_event_bus = NodePath("../BattleEventBus")
+
+[node name="BattleEventBus" type="Node" parent="."]
+script = ExtResource("25_ykxv7")
+
+[node name="BattleRegistry" type="Node" parent="." node_paths=PackedStringArray("tile_manager", "battle_event_bus", "battle_stats_container")]
+script = ExtResource("26_4mo7w")
+tile_manager = NodePath("../TileManager")
+battle_event_bus = NodePath("../BattleEventBus")
+battle_stats_container = NodePath("../BattleStatsNodeContainer")
+
+[node name="DeploymentSystem" type="Node" parent="." node_paths=PackedStringArray("battle_events", "sprite_service")]
+script = ExtResource("27_xwyvj")
+battle_events = NodePath("../BattleEventBus")
+sprite_service = NodePath("UnitSpriteService")
+
+[node name="UnitSpriteService" type="Node" parent="DeploymentSystem"]
+script = ExtResource("28_e07j2")
+
+[node name="TileManager" type="Node" parent="."]
+script = ExtResource("17_tysm8")
+
+[node name="Highlightmanager" type="Node" parent="."]
+script = ExtResource("17_4mo7w")
+
+[node name="CombatSystem" type="Node" parent="." node_paths=PackedStringArray("turn_manager", "movement_controller", "action_controller", "combat_ui_manager", "combat_effects_manager", "damage_controller", "victory_manager", "battle_registry", "battle_events", "tile_manager", "highlight_manager")]
+script = ExtResource("20_3mf6q")
+turn_manager = NodePath("TurnManager")
+movement_controller = NodePath("UnifiedMovementSystem")
+action_controller = NodePath("ActionController")
+combat_ui_manager = NodePath("CombatUIManager")
+combat_effects_manager = NodePath("../EffectsManager")
+damage_controller = NodePath("DamageManager")
+victory_manager = NodePath("VictoryManager")
+battle_registry = NodePath("../BattleRegistry")
+battle_events = NodePath("../BattleEventBus")
+tile_manager = NodePath("../TileManager")
+highlight_manager = NodePath("../Highlightmanager")
+
+[node name="DamageManager" type="Node" parent="CombatSystem"]
+script = ExtResource("20_ngg1c")
+
+[node name="CombatUIManager" type="Node" parent="CombatSystem"]
+script = ExtResource("22_dp66y")
+
+[node name="TurnManager" type="Node" parent="CombatSystem" node_paths=PackedStringArray("player_turn_coordinator", "enemy_turn_coordinator", "battle_events", "effects_manager")]
+script = ExtResource("20_cf6h7")
+player_turn_coordinator = NodePath("../../PlayerTurnCoordinator")
+enemy_turn_coordinator = NodePath("../../EnemyTurnCoordinator")
+battle_events = NodePath("../../BattleEventBus")
+effects_manager = NodePath("../../EffectsManager")
+
+[node name="ActionController" type="Node" parent="CombatSystem" node_paths=PackedStringArray("player_turn_coordinator", "turn_manager", "unified_movement", "charm_action_handler")]
+script = ExtResource("41_lvoes")
+player_turn_coordinator = NodePath("../../PlayerTurnCoordinator")
+turn_manager = NodePath("../TurnManager")
+unified_movement = NodePath("../UnifiedMovementSystem")
+charm_action_handler = NodePath("../../CharmactionHandler")
+
+[node name="VictoryManager" type="Node" parent="CombatSystem" node_paths=PackedStringArray("combat_system", "battle_registry", "battle_events", "turn_manager")]
+script = ExtResource("22_w7e5o")
+victory_type = 1
+max_turns = 10
+combat_system = NodePath("..")
+battle_registry = NodePath("../../BattleRegistry")
+battle_events = NodePath("../../BattleEventBus")
+turn_manager = NodePath("../TurnManager")
+
+[node name="UnifiedMovementSystem" type="Node" parent="CombatSystem" node_paths=PackedStringArray("tilemap_grid", "tile_manager", "battle_registry", "highlight_manager", "battle_events")]
+script = ExtResource("22_jsh75")
+tilemap_grid = NodePath("../../TileGrid")
+tile_manager = NodePath("../../TileManager")
+battle_registry = NodePath("../../BattleRegistry")
+highlight_manager = NodePath("../../Highlightmanager")
+battle_events = NodePath("../../BattleEventBus")
+
+[node name="EffectsManager" type="Node" parent="." node_paths=PackedStringArray("status_effects_manager", "passive_abilities_manager", "tile_effects_manager", "battle_registry", "battle_events", "tile_manager")]
+script = ExtResource("23_by7v0")
+status_effects_manager = NodePath("StatusEffectsManager")
+passive_abilities_manager = NodePath("PassiveAbilitymanager")
+tile_effects_manager = NodePath("TileEffectsManger")
+battle_registry = NodePath("../BattleRegistry")
+battle_events = NodePath("../BattleEventBus")
+tile_manager = NodePath("../TileManager")
+
+[node name="PassiveAbilitymanager" type="Node" parent="EffectsManager" node_paths=PackedStringArray("battle_registry", "battle_events")]
+script = ExtResource("24_ee6ol")
+battle_registry = NodePath("../../BattleRegistry")
+battle_events = NodePath("../../BattleEventBus")
+
+[node name="StatusEffectsManager" type="Node" parent="EffectsManager" node_paths=PackedStringArray("battle_registry", "battle_events", "effects_manager")]
+script = ExtResource("24_on2bf")
+battle_registry = NodePath("../../BattleRegistry")
+battle_events = NodePath("../../BattleEventBus")
+effects_manager = NodePath("..")
+
+[node name="TileEffectsManger" type="Node" parent="EffectsManager" node_paths=PackedStringArray("tilemap_grid", "tile_manager", "battle_events", "battle_registry", "effects_manager")]
+script = ExtResource("22_lwbi5")
+tilemap_grid = NodePath("../../TileGrid")
+tile_manager = NodePath("../../TileManager")
+battle_events = NodePath("../../BattleEventBus")
+battle_registry = NodePath("../../BattleRegistry")
+effects_manager = NodePath("..")
+
+[node name="XPSystem" type="Node" parent="."]
+script = ExtResource("23_ykxv7")
+
+[node name="BattleAudioController" type="Node" parent="."]
+script = ExtResource("25_xwyvj")
+background_music = ExtResource("24_e07j2")
+auto_play = false
+rain_ambient = ExtResource("27_e07j2")
+
+[node name="UnifiedViusalSpawner" type="Node" parent="." node_paths=PackedStringArray("battle_units_parent", "tile_manager")]
+script = ExtResource("29_fwhbw")
+base_unit_scene = ExtResource("19_lwbi5")
+battle_units_parent = NodePath("../BattleUnits")
+tile_manager = NodePath("../TileManager")
+
+[node name="EnemySpawner" type="Node" parent="." node_paths=PackedStringArray("battle_events")]
+script = ExtResource("30_fwhbw")
+battle_events = NodePath("../BattleEventBus")
+
+[node name="UIRoot" type="CanvasLayer" parent="."]
+
+[node name="StartBattle" type="Button" parent="UIRoot" node_paths=PackedStringArray("deployment_system", "battle_events")]
+custom_minimum_size = Vector2(100, 50)
+layout_direction = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -92.0
+offset_top = -31.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "StartBattle"
+script = ExtResource("27_dcwj8")
+deployment_system = NodePath("../../DeploymentSystem")
+battle_events = NodePath("../../BattleEventBus")
+
+[node name="UnitActionMenu" type="PopupMenu" parent="UIRoot" node_paths=PackedStringArray("player_turn_coordinator")]
+title = "Unit Actions"
+size = Vector2i(100, 182)
+transient_to_focused = true
+unresizable = false
+max_size = Vector2i(4000, 4000)
+theme = ExtResource("37_m8oo3")
+system_menu_id = 2
+item_count = 6
+item_0/text = "Move"
+item_0/id = 0
+item_1/text = "Ability"
+item_1/id = 1
+item_2/text = "Charm"
+item_2/id = 2
+item_3/text = "Speical"
+item_3/id = 3
+item_4/text = "Item"
+item_4/id = 4
+item_5/text = "Wait"
+item_5/id = 5
+script = ExtResource("41_on642")
+player_turn_coordinator = NodePath("../../PlayerTurnCoordinator")
+
+[node name="PopupMenu" type="PopupMenu" parent="UIRoot"]
+
+[node name="PopupPanel" type="PopupPanel" parent="UIRoot"]
+
+[node name="Targetinfo" type="Control" parent="UIRoot"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="UIRoot"]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Gridoverlay" type="Node2D" parent="."]
+script = ExtResource("27_ct8ul")
+line_thickness = 5.0
+
+[node name="SpawnpointContat" type="Node2D" parent="."]
+
+[node name="EnemySpawnPoint" type="Node2D" parent="SpawnpointContat" node_paths=PackedStringArray("battle_event_bus")]
+position = Vector2(1368, 768)
+script = ExtResource("36_ngg1c")
+enemy_template = ExtResource("35_by7v0")
+spawn_id = "Void_01"
+tiles = Array[Vector2i]([Vector2i(5, 5)])
+battle_event_bus = NodePath("../../BattleEventBus")
+marker_radius = 128.0
+spawn_color = Color(1, 0, 0, 0.196078)
+
+[node name="Sprite2D" type="Sprite2D" parent="SpawnpointContat/EnemySpawnPoint"]
+
+[node name="PlayerDataLoader" type="Node" parent="."]
+script = ExtResource("39_by7v0")
+
+[node name="BattleUnits" type="Node2D" parent="."]
+
+[node name="DeploymentCoordinator" type="Node" parent="." node_paths=PackedStringArray("deployment_system", "zone_to_tile_translator", "player_data_loader", "enemy_spawner", "unified_visual_spawner", "battle_assembler")]
+script = ExtResource("40_ee6ol")
+deployment_system = NodePath("../DeploymentSystem")
+zone_to_tile_translator = NodePath("../ZonetotileTranlation")
+player_data_loader = NodePath("../PlayerDataLoader")
+enemy_spawner = NodePath("../EnemySpawner")
+unified_visual_spawner = NodePath("../UnifiedViusalSpawner")
+battle_assembler = NodePath("../BattleAnimationManager")
+
+[node name="ZonetotileTranlation" type="Node" parent="."]
+script = ExtResource("39_lvoes")
+
+[node name="UnitViusalController" type="Node" parent="." node_paths=PackedStringArray("tile_manager", "battle_event_bus", "battle_registry")]
+script = ExtResource("39_ee6ol")
+tile_manager = NodePath("../TileManager")
+battle_event_bus = NodePath("../BattleEventBus")
+battle_registry = NodePath("../BattleRegistry")
+
+[node name="PlayerTurnCoordinator" type="Node" parent="." node_paths=PackedStringArray("battle_registry", "battle_event_bus")]
+script = ExtResource("43_hopht")
+battle_registry = NodePath("../BattleRegistry")
+battle_event_bus = NodePath("../BattleEventBus")
+
+[node name="EnemyTurnCoordinator" type="Node" parent="." node_paths=PackedStringArray("battle_registry", "battle_event_bus", "ai_system")]
+script = ExtResource("46_ag7dp")
+battle_registry = NodePath("../BattleRegistry")
+battle_event_bus = NodePath("../BattleEventBus")
+ai_system = NodePath("../EnemyAI")
+
+[node name="EnemyAI" type="Node" parent="." node_paths=PackedStringArray("battle_registry", "battle_event_bus")]
+script = ExtResource("47_ys5t3")
+battle_registry = NodePath("../BattleRegistry")
+battle_event_bus = NodePath("../BattleEventBus")
+
+[node name="Targetingsystem" type="Node" parent="."]
+
+[node name="PersistentDatamanager" type="Node" parent="." node_paths=PackedStringArray("battle_registry")]
+script = ExtResource("50_hqjxr")
+battle_registry = NodePath("../BattleRegistry")
+
+[node name="BattleStatsNodeContainer" type="Node" parent="."]
+
+[node name="BaseActionHandler" type="Node" parent="."]
+script = ExtResource("56_qk08c")
+
+[node name="CharmactionHandler" type="Node" parent="." node_paths=PackedStringArray("battle_registry", "map_adapter", "highlight_manager", "battle_event_bus", "relationship_system")]
+script = ExtResource("51_m8oo3")
+battle_registry = NodePath("../BattleRegistry")
+map_adapter = NodePath("")
+highlight_manager = NodePath("../Highlightmanager")
+battle_event_bus = NodePath("../BattleEventBus")
+relationship_system = NodePath("../RelationshipSystem")
+
+[node name="RelationshipSystem" type="Node" parent="."]
+script = ExtResource("52_to6sv")
+
+[node name="TypeMatrix" type="Node" parent="RelationshipSystem"]
+script = ExtResource("54_vuu2p")
+
+[node name="InteractionCalculator" type="Node" parent="RelationshipSystem"]
+script = ExtResource("55_qk08c")
+
+[node name="InputHandler" type="Node" parent="." node_paths=PackedStringArray("player_turn_coordinator", "action_controller", "unit_action_menu", "unified_movement", "tile_manager")]
+script = ExtResource("54_u3irc")
+player_turn_coordinator = NodePath("../PlayerTurnCoordinator")
+action_controller = NodePath("../CombatSystem/ActionController")
+unit_action_menu = NodePath("../UIRoot/UnitActionMenu")
+unified_movement = NodePath("../CombatSystem/UnifiedMovementSystem")
+tile_manager = NodePath("../TileManager")

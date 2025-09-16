@@ -1,0 +1,91 @@
+[gd_scene load_steps=3 format=3 uid="uid://bcxob6fv7271d"]
+
+[ext_resource type="Script" uid="uid://oscuswa8xtsr" path="res://ui/MessengerUI.gd" id="1_fyy2r"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rlwrf"]
+bg_color = Color(0.2, 0.2, 0.3, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4, 0.4, 0.6, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="MessengerUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fyy2r")
+
+[node name="Background" type="Panel" parent="."]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -200.0
+offset_right = 250.0
+offset_bottom = 200.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_rlwrf")
+
+[node name="MainVBox" type="VBoxContainer" parent="Background"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+theme_override_constants/separation = 15
+
+[node name="Header" type="HBoxContainer" parent="Background/MainVBox"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Portrait" type="TextureRect" parent="Background/MainVBox/Header"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 5
+
+[node name="CharacterInfo" type="VBoxContainer" parent="Background/MainVBox/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CharacterName" type="Label" parent="Background/MainVBox/Header/CharacterInfo"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Messenger"
+
+[node name="CloseButton" type="Button" parent="Background/MainVBox/Header"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "✕"
+
+[node name="GreetingLabel" type="Label" parent="Background/MainVBox"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.827451, 0.827451, 0.827451, 1)
+theme_override_font_sizes/font_size = 14
+text = "What would you like to do?"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="OptionsScroll" type="ScrollContainer" parent="Background/MainVBox"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="OptionsContainer" type="VBoxContainer" parent="Background/MainVBox/OptionsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8

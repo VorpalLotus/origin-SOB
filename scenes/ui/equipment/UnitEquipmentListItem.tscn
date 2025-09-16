@@ -1,0 +1,98 @@
+[gd_scene load_steps=6 format=3 uid="uid://coo2g5klxeudi"]
+
+[ext_resource type="Script" uid="uid://bwcidsjhsb385" path="res://Scripts/UI/equipment/equipment_list_item.gd" id="1_o7r1o"]
+[ext_resource type="FontFile" uid="uid://bjvjb3d10akan" path="res://Assets/Type/Lora-Medium.ttf" id="2_ogily"]
+[ext_resource type="Theme" uid="uid://ducyxolh8a4f6" path="res://Artworkandresorces/uiThemes/UIPopupmenu.tres" id="3_1fchc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wr8wn"]
+bg_color = Color(0.2, 0.2, 0.25, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4, 0.4, 0.5, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="Theme" id="Theme_wo3e8"]
+default_font = ExtResource("2_ogily")
+default_font_size = 16
+
+[node name="UnitEquipmentListItem" type="Control"]
+custom_minimum_size = Vector2(400, 80)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1520.0
+offset_bottom = -960.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o7r1o")
+
+[node name="BackgroundPanel" type="Panel" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_wr8wn")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+
+[node name="PortraitRect" type="TextureRect" parent="HBoxContainer"]
+texture_filter = 1
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 5
+
+[node name="InfoContainer" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = SubResource("Theme_wo3e8")
+
+[node name="NameLabel" type="Label" parent="HBoxContainer/InfoContainer"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+theme = ExtResource("3_1fchc")
+theme_override_font_sizes/font_size = 16
+text = "Unit Name"
+autowrap_mode = 3
+
+[node name="BloodlineLabel" type="Label" parent="HBoxContainer/InfoContainer"]
+modulate = Color(0.8, 0.8, 0.8, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Bloodline: Unknown"
+
+[node name="BloodItem" type="Label" parent="HBoxContainer/InfoContainer"]
+modulate = Color(0.7, 0.7, 0.7, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Blood Item: None"
+
+[node name="Accessory1" type="Label" parent="HBoxContainer/InfoContainer"]
+modulate = Color(0.7, 0.7, 0.7, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Accessory 1: None"
+
+[node name="Accessory2" type="Label" parent="HBoxContainer/InfoContainer"]
+modulate = Color(0.7, 0.7, 0.7, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Accessory 2: None"
+
+[node name="SelectButton" type="Button" parent="HBoxContainer"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_vertical = 4
+text = "Select"

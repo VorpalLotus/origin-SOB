@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="PassiveAbility" load_steps=3 format=3 uid="uid://cpb1eixoiwp8g"]
+
+[ext_resource type="Script" uid="uid://22cccuxgfu6t" path="res://MajorSystems/Statsstuff/StatBonus.gd" id="1_8y3hq"]
+[ext_resource type="Script" uid="uid://l6xmvom2diwo" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/PassiveAbilities.gd" id="2_hadgr"]
+
+[resource]
+script = ExtResource("2_hadgr")
+ability_name = "Magic Gain"
+ability_id = "Magic_Gain"
+description = "+1 magic for 5 turns"
+version = 1
+apply_on_combat_start = true
+apply_each_turn = true
+turns_applied_for = 1
+stat_bonuses = Array[ExtResource("1_8y3hq")]([])
+allow_stat_stacking = true
+stat_stack_behavior = 0
+has_regeneration = false
+regen_amount = 0
+regen_type = 0
+regen_triggers = Array[int]([0])
+movement_bonus = 0
+action_bonus = 0
+prevents_death = false
+death_prevention_threshold = 1
+death_prevention_uses = 1
+special_effects = Array[Dictionary]([])
+modifier_effects = Array[Dictionary]([])
+tags = Array[String]([])
+requires_tags = Array[String]([])
+forbids_tags = Array[String]([])
+slot_type = "general"
+is_unique = false
+exclusive_with = Array[String]([])
+required_with = Array[String]([])
+availability_type = "Learned"
+availability_data = {}
+has_unlock_requirements = false
+required_level = 1
+required_abilities = Array[String]([])
+required_stats = {}
+ui_color = Color(1, 1, 1, 1)
+show_in_status = true
+status_immunities = Array[int]([])
+status_resistances = Array[int]([])
+status_resistance_values = Array[float]([])
+physical_protection = 0
+physical_resistance_value = 0.5
+magic_protection = 0
+magic_resistance_value = 0.5
+true_protection = 0
+true_resistance_value = 0.5
+void_protection = 0
+void_resistance_value = 0.5
+bloodline_protection = 0
+bloodline_resistance_value = 0.5
+has_conditions = false
+condition_type = ""
+condition_value = 0.5
+is_disabled = false
+disable_reason = ""
+balance_notes = ""
+debug_logging = false
+test_only = false
+metadata/_custom_type_script = "uid://l6xmvom2diwo"

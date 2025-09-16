@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BloodlineData" load_steps=3 format=3 uid="uid://dpo0b2efj74tg"]
+
+[ext_resource type="Script" uid="uid://bne1fkqbqy7sq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlines.gd" id="1_lc4jt"]
+[ext_resource type="Texture2D" uid="uid://cpn6xlf5w7pob" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/void.png" id="2_ss5c6"]
+
+[resource]
+script = ExtResource("1_lc4jt")
+name = "Void"
+bloodline_id = "Void"
+description = "The Void is not a bloodline but a creeping force born from denial, fear, and erasure. Its presence unravels meaning, devours connections, and leaves only silence where purpose once lived."
+symbol = ExtResource("2_ss5c6")
+shared_resources = Array[Resource]([])
+metadata/_custom_type_script = "uid://bne1fkqbqy7sq"

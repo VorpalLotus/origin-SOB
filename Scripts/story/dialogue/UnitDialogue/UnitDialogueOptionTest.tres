@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="UnitDialogueOptionResource" load_steps=2 format=3 uid="uid://c38fmtuhf7fkl"]
+
+[ext_resource type="Script" uid="uid://bl7dtgbjjbvij" path="res://Scripts/story/dialogue/UnitDialogue/UnitDialogueOptionResource.gd" id="1_5fof0"]
+
+[resource]
+script = ExtResource("1_5fof0")
+option_text = "test dialogueoption"
+response_text = "I was alway a bit of a test text"
+option_type = "info"
+always_available = true
+require_completed_arc = ""
+require_multiple_arcs = Array[String]([])
+require_any_arc = Array[String]([])
+require_highest_bond_level = 0
+require_event_completed = ""
+require_story_flag = ""
+require_story_flag_value = null
+require_item = ""
+require_any_items = Array[String]([])
+require_choice_points = {}
+unlock_id = ""
+unlock_message = ""
+unlock_type = "none"
+alternative_text = "what"
+use_alternative_if_arc = ""
+use_alternative_if_flag = ""
+alternative_response = "umm"
+use_alt_response_if_arc = ""
+use_alt_response_if_flag = ""
+metadata/_custom_type_script = "uid://bl7dtgbjjbvij"

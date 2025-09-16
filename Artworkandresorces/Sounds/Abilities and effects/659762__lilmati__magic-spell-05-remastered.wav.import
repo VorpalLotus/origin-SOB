@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b5rogowrs3tgw"
+path="res://.godot/imported/659762__lilmati__magic-spell-05-remastered.wav-07c0a8c2b983432c80d7b3c0433a8842.sample"
+
+[deps]
+
+source_file="res://Artworkandresorces/Sounds/Abilities and effects/659762__lilmati__magic-spell-05-remastered.wav"
+dest_files=["res://.godot/imported/659762__lilmati__magic-spell-05-remastered.wav-07c0a8c2b983432c80d7b3c0433a8842.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

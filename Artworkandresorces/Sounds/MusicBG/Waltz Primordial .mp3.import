@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dbgk3fdiivej0"
+path="res://.godot/imported/Waltz Primordial .mp3-78025376fcff6f4e1247e720c2854590.mp3str"
+
+[deps]
+
+source_file="res://Artworkandresorces/Sounds/MusicBG/Waltz Primordial .mp3"
+dest_files=["res://.godot/imported/Waltz Primordial .mp3-78025376fcff6f4e1247e720c2854590.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

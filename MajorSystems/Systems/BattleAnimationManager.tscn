@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://crnufc36klep1"]
+
+[ext_resource type="Script" uid="uid://clppk8wh6eojs" path="res://Animations/BattleAnimtationManager.gd" id="1_n4jvx"]
+
+[node name="BattleAnimationManager" type="Node"]
+script = ExtResource("1_n4jvx")

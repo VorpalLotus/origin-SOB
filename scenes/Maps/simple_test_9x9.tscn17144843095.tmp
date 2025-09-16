@@ -1,0 +1,2459 @@
+[gd_scene load_steps=87 format=3 uid="uid://dext0lmj6errl"]
+
+[ext_resource type="PackedScene" uid="uid://dgv7qknwggaq0" path="res://scenes/BattleTile.tscn" id="1_bl4nt"]
+[ext_resource type="Script" uid="uid://bwahf4e7pckew" path="res://MajorSystems/MapSystems/MapLoader.gd" id="1_uqxg8"]
+[ext_resource type="Script" uid="uid://cekq2abtfrkc1" path="res://MajorSystems/TilesandMovement/TileTemplate.gd" id="3_h15m2"]
+[ext_resource type="Script" uid="uid://dfgk1xe4k17l6" path="res://MajorSystems/DeploymentSystem/DeploymentArea.gd" id="3_yyyl1"]
+[ext_resource type="Script" uid="uid://bwr2ycct6gmdo" path="res://scenes/Tools/EnemySpawnPoint.gd" id="4_4mcx7"]
+
+[sub_resource type="Resource" id="Resource_2f3ns"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ha06e"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_04wk6"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_e1bha"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_6skx8"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ithd1"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_qyqbm"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_b7pcd"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ya5sx"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_y3n0s"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ago2n"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_15y6u"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_76skr"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_1edpr"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_rbh5o"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_p22bq"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ktede"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ujgy8"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ay5mh"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_lkkbi"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_cwqvj"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_jwttm"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_d7lqf"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_xsds1"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_1sqd8"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_eef6o"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_jkq0x"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_bun3p"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_7xy1x"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_080qg"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_n64pg"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_o18nf"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_lim55"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_llr4e"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_tfml3"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ymw2e"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_53swc"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_2081g"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_dkq28"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_k74uh"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_dhbi1"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_2huaq"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_bbw67"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_6n20t"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_bd7ah"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_inmkb"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_soloq"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_f1ygx"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_rs677"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ha6sn"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_1jux3"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_nujot"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_jmlgl"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_6wkbd"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_c3n8h"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_8124s"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_h131p"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_7m2p6"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_aklwy"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_y6wie"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_6np7o"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_6av36"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_58d8p"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_ihp2c"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_mttfs"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_a4y4t"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_1unw7"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_38a6g"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_vy4kl"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_qkjm8"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_xkg7q"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_saqap"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_uo2wk"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_kegj2"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_8ekye"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_1gv8w"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_vicwj"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_bgd7g"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_m4yfr"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_upl3i"]
+script = ExtResource("3_h15m2")
+tile_type = "grass"
+display_name = "Grass"
+description = "Basic grass tile"
+passable = true
+movement_cost = 1
+defense_bonus = 0
+fog_block = false
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[sub_resource type="Resource" id="Resource_m6ct6"]
+script = ExtResource("3_h15m2")
+tile_type = "forest"
+display_name = "Forest"
+description = "Dense forest"
+passable = true
+movement_cost = 2
+defense_bonus = 20
+fog_block = true
+elevation = 0
+terrain_effect = "none"
+is_objective_point = false
+is_healing_zone = false
+is_hazard = false
+danger_level = 0
+turn_start_heal = 0
+turn_start_damage = 0
+turn_start_temp_defense = 0
+turn_end_heal = 0
+turn_end_damage = 0
+movement_bonus = 0
+attack_bonus = 0
+custom_tags = Array[String]([])
+special_properties = {}
+
+[node name="SimpleTestMap" type="Node2D"]
+script = ExtResource("1_uqxg8")
+
+[node name="TileGrid" type="Node2D" parent="."]
+
+[node name="Tile_0_0" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+template = SubResource("Resource_2f3ns")
+
+[node name="Tile_1_0" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(256, 0)
+coord = Vector2i(1, 0)
+template = SubResource("Resource_ha06e")
+
+[node name="Tile_2_0" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(512, 0)
+coord = Vector2i(2, 0)
+template = SubResource("Resource_04wk6")
+
+[node name="Tile_3_0" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(768, 0)
+coord = Vector2i(3, 0)
+template = SubResource("Resource_e1bha")
+
+[node name="Tile_4_0" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1024, 0)
+coord = Vector2i(4, 0)
+template = SubResource("Resource_6skx8")
+
+[node name="Tile_5_0" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1280, 0)
+coord = Vector2i(5, 0)
+template = SubResource("Resource_ithd1")
+
+[node name="Tile_6_0" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1536, 0)
+coord = Vector2i(6, 0)
+template = SubResource("Resource_qyqbm")
+
+[node name="Tile_7_0" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1792, 0)
+coord = Vector2i(7, 0)
+template = SubResource("Resource_b7pcd")
+
+[node name="Tile_8_0" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(2048, 0)
+coord = Vector2i(8, 0)
+template = SubResource("Resource_ya5sx")
+
+[node name="Tile_0_1" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(0, 256)
+coord = Vector2i(0, 1)
+template = SubResource("Resource_y3n0s")
+
+[node name="Tile_1_1" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(256, 256)
+coord = Vector2i(1, 1)
+template = SubResource("Resource_ago2n")
+
+[node name="Tile_2_1" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(512, 256)
+coord = Vector2i(2, 1)
+template = SubResource("Resource_15y6u")
+
+[node name="Tile_3_1" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(768, 256)
+coord = Vector2i(3, 1)
+template = SubResource("Resource_76skr")
+
+[node name="Tile_4_1" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1024, 256)
+coord = Vector2i(4, 1)
+template = SubResource("Resource_1edpr")
+
+[node name="Tile_5_1" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1280, 256)
+coord = Vector2i(5, 1)
+template = SubResource("Resource_rbh5o")
+
+[node name="Tile_6_1" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1536, 256)
+coord = Vector2i(6, 1)
+template = SubResource("Resource_p22bq")
+
+[node name="Tile_7_1" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1792, 256)
+coord = Vector2i(7, 1)
+template = SubResource("Resource_ktede")
+
+[node name="Tile_8_1" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(2048, 256)
+coord = Vector2i(8, 1)
+template = SubResource("Resource_ujgy8")
+
+[node name="Tile_0_2" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(0, 512)
+coord = Vector2i(0, 2)
+template = SubResource("Resource_ay5mh")
+
+[node name="Tile_1_2" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(256, 512)
+coord = Vector2i(1, 2)
+template = SubResource("Resource_lkkbi")
+
+[node name="Tile_2_2" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(512, 512)
+coord = Vector2i(2, 2)
+template = SubResource("Resource_cwqvj")
+
+[node name="Tile_3_2" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(768, 512)
+coord = Vector2i(3, 2)
+template = SubResource("Resource_jwttm")
+
+[node name="Tile_4_2" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1024, 512)
+coord = Vector2i(4, 2)
+template = SubResource("Resource_d7lqf")
+
+[node name="Tile_5_2" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1280, 512)
+coord = Vector2i(5, 2)
+template = SubResource("Resource_xsds1")
+
+[node name="Tile_6_2" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1536, 512)
+coord = Vector2i(6, 2)
+template = SubResource("Resource_1sqd8")
+
+[node name="Tile_7_2" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1792, 512)
+coord = Vector2i(7, 2)
+template = SubResource("Resource_eef6o")
+
+[node name="Tile_8_2" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(2048, 512)
+coord = Vector2i(8, 2)
+template = SubResource("Resource_jkq0x")
+
+[node name="Tile_0_3" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(0, 768)
+coord = Vector2i(0, 3)
+template = SubResource("Resource_bun3p")
+
+[node name="Tile_1_3" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(256, 768)
+coord = Vector2i(1, 3)
+template = SubResource("Resource_7xy1x")
+
+[node name="Tile_2_3" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(512, 768)
+coord = Vector2i(2, 3)
+template = SubResource("Resource_080qg")
+
+[node name="Tile_3_3" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(768, 768)
+coord = Vector2i(3, 3)
+template = SubResource("Resource_n64pg")
+
+[node name="Tile_4_3" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1024, 768)
+coord = Vector2i(4, 3)
+template = SubResource("Resource_o18nf")
+
+[node name="Tile_5_3" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1280, 768)
+coord = Vector2i(5, 3)
+template = SubResource("Resource_lim55")
+
+[node name="Tile_6_3" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1536, 768)
+coord = Vector2i(6, 3)
+template = SubResource("Resource_llr4e")
+
+[node name="Tile_7_3" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1792, 768)
+coord = Vector2i(7, 3)
+template = SubResource("Resource_tfml3")
+
+[node name="Tile_8_3" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(2048, 768)
+coord = Vector2i(8, 3)
+template = SubResource("Resource_ymw2e")
+
+[node name="Tile_0_4" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(0, 1024)
+coord = Vector2i(0, 4)
+template = SubResource("Resource_53swc")
+
+[node name="Tile_1_4" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(256, 1024)
+coord = Vector2i(1, 4)
+template = SubResource("Resource_2081g")
+
+[node name="Tile_2_4" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(512, 1024)
+coord = Vector2i(2, 4)
+template = SubResource("Resource_dkq28")
+
+[node name="Tile_3_4" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(768, 1024)
+coord = Vector2i(3, 4)
+template = SubResource("Resource_k74uh")
+
+[node name="Tile_4_4" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1024, 1024)
+coord = Vector2i(4, 4)
+template = SubResource("Resource_dhbi1")
+
+[node name="Tile_5_4" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1280, 1024)
+coord = Vector2i(5, 4)
+template = SubResource("Resource_2huaq")
+
+[node name="Tile_6_4" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1536, 1024)
+coord = Vector2i(6, 4)
+template = SubResource("Resource_bbw67")
+
+[node name="Tile_7_4" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1792, 1024)
+coord = Vector2i(7, 4)
+template = SubResource("Resource_6n20t")
+
+[node name="Tile_8_4" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(2048, 1024)
+coord = Vector2i(8, 4)
+template = SubResource("Resource_bd7ah")
+
+[node name="Tile_0_5" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(0, 1280)
+coord = Vector2i(0, 5)
+template = SubResource("Resource_inmkb")
+
+[node name="Tile_1_5" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(256, 1280)
+coord = Vector2i(1, 5)
+template = SubResource("Resource_soloq")
+
+[node name="Tile_2_5" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(512, 1280)
+coord = Vector2i(2, 5)
+template = SubResource("Resource_f1ygx")
+
+[node name="Tile_3_5" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(768, 1280)
+coord = Vector2i(3, 5)
+template = SubResource("Resource_rs677")
+
+[node name="Tile_4_5" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1024, 1280)
+coord = Vector2i(4, 5)
+template = SubResource("Resource_ha6sn")
+
+[node name="Tile_5_5" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1280, 1280)
+coord = Vector2i(5, 5)
+template = SubResource("Resource_1jux3")
+
+[node name="Tile_6_5" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1536, 1280)
+coord = Vector2i(6, 5)
+template = SubResource("Resource_nujot")
+
+[node name="Tile_7_5" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1792, 1280)
+coord = Vector2i(7, 5)
+template = SubResource("Resource_jmlgl")
+
+[node name="Tile_8_5" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(2048, 1280)
+coord = Vector2i(8, 5)
+template = SubResource("Resource_6wkbd")
+
+[node name="Tile_0_6" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(0, 1536)
+coord = Vector2i(0, 6)
+template = SubResource("Resource_c3n8h")
+
+[node name="Tile_1_6" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(256, 1536)
+coord = Vector2i(1, 6)
+template = SubResource("Resource_8124s")
+
+[node name="Tile_2_6" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(512, 1536)
+coord = Vector2i(2, 6)
+template = SubResource("Resource_h131p")
+
+[node name="Tile_3_6" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(768, 1536)
+coord = Vector2i(3, 6)
+template = SubResource("Resource_7m2p6")
+
+[node name="Tile_4_6" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1024, 1536)
+coord = Vector2i(4, 6)
+template = SubResource("Resource_aklwy")
+
+[node name="Tile_5_6" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1280, 1536)
+coord = Vector2i(5, 6)
+template = SubResource("Resource_y6wie")
+
+[node name="Tile_6_6" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1536, 1536)
+coord = Vector2i(6, 6)
+template = SubResource("Resource_6np7o")
+
+[node name="Tile_7_6" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1792, 1536)
+coord = Vector2i(7, 6)
+template = SubResource("Resource_6av36")
+
+[node name="Tile_8_6" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(2048, 1536)
+coord = Vector2i(8, 6)
+template = SubResource("Resource_58d8p")
+
+[node name="Tile_0_7" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(0, 1792)
+coord = Vector2i(0, 7)
+template = SubResource("Resource_ihp2c")
+
+[node name="Tile_1_7" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(256, 1792)
+coord = Vector2i(1, 7)
+template = SubResource("Resource_mttfs")
+
+[node name="Tile_2_7" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(512, 1792)
+coord = Vector2i(2, 7)
+template = SubResource("Resource_a4y4t")
+
+[node name="Tile_3_7" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(768, 1792)
+coord = Vector2i(3, 7)
+template = SubResource("Resource_1unw7")
+
+[node name="Tile_4_7" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1024, 1792)
+coord = Vector2i(4, 7)
+template = SubResource("Resource_38a6g")
+
+[node name="Tile_5_7" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1280, 1792)
+coord = Vector2i(5, 7)
+template = SubResource("Resource_vy4kl")
+
+[node name="Tile_6_7" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1536, 1792)
+coord = Vector2i(6, 7)
+template = SubResource("Resource_qkjm8")
+
+[node name="Tile_7_7" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1792, 1792)
+coord = Vector2i(7, 7)
+template = SubResource("Resource_xkg7q")
+
+[node name="Tile_8_7" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(2048, 1792)
+coord = Vector2i(8, 7)
+template = SubResource("Resource_saqap")
+
+[node name="Tile_0_8" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(0, 2048)
+coord = Vector2i(0, 8)
+template = SubResource("Resource_uo2wk")
+
+[node name="Tile_1_8" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(256, 2048)
+coord = Vector2i(1, 8)
+template = SubResource("Resource_kegj2")
+
+[node name="Tile_2_8" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(512, 2048)
+coord = Vector2i(2, 8)
+template = SubResource("Resource_8ekye")
+
+[node name="Tile_3_8" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(768, 2048)
+coord = Vector2i(3, 8)
+template = SubResource("Resource_1gv8w")
+
+[node name="Tile_4_8" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1024, 2048)
+coord = Vector2i(4, 8)
+template = SubResource("Resource_vicwj")
+
+[node name="Tile_5_8" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1280, 2048)
+coord = Vector2i(5, 8)
+template = SubResource("Resource_bgd7g")
+
+[node name="Tile_6_8" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1536, 2048)
+coord = Vector2i(6, 8)
+template = SubResource("Resource_m4yfr")
+
+[node name="Tile_7_8" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(1792, 2048)
+coord = Vector2i(7, 8)
+template = SubResource("Resource_upl3i")
+
+[node name="Tile_8_8" parent="TileGrid" instance=ExtResource("1_bl4nt")]
+position = Vector2(2048, 2048)
+coord = Vector2i(8, 8)
+template = SubResource("Resource_m6ct6")
+
+[node name="DeploymentArea" type="Node2D" parent="."]
+script = ExtResource("3_yyyl1")
+deployment_tiles = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 1), Vector2i(1, 0), Vector2i(0, 1), Vector2i(2, 1), Vector2i(2, 2), Vector2i(1, 2), Vector2i(3, 1), Vector2i(0, 2), Vector2i(2, 0), Vector2i(1, 3)])
+
+[node name="EmemySpawns" type="Node2D" parent="."]
+
+[node name="Void_01" type="Node2D" parent="EmemySpawns"]
+position = Vector2(1792, 1792)
+script = ExtResource("4_4mcx7")
+enemy_template_id = "Void_01"
+auto_spawn_on_battle_start = false
+spawn_immediately_on_map_load = true
+
+[node name="CombatSystem" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0

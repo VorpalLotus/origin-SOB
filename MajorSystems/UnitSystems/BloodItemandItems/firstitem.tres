@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3 uid="uid://whuf52h8lff7"]
+
+[ext_resource type="Script" uid="uid://dqhl1gc2ydi" path="res://MajorSystems/UnitSystems/BloodItemandItems/ItemDataAcessory.gd" id="1_5kdnk"]
+
+[resource]
+script = ExtResource("1_5kdnk")
+name = "testItem"
+item_id = "testItem"
+description = "testItem"
+item_type = null
+rarity = null
+stat_bonuses = null
+base_value = null
+value_modifier = null
+metadata/_custom_type_script = "uid://dqhl1gc2ydi"

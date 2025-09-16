@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="JobData" load_steps=2 format=3 uid="uid://yw0pyn8op6lf"]
+
+[ext_resource type="Script" uid="uid://klllhvjuevmi" path="res://MajorSystems/UnitSystems/JobSystems/JobData.gd" id="1_rb8ip"]
+
+[resource]
+script = ExtResource("1_rb8ip")
+job_id = "Healer"
+display_name = "Healer"
+description = "Healer"
+growth_rates = {
+0: 0.8,
+1: 0.01,
+2: 0.3,
+3: 0.8,
+4: 0.3,
+5: 0.01,
+6: 0.5,
+7: 0.3,
+8: 0.3
+}
+metadata/_custom_type_script = "uid://klllhvjuevmi"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="JobData" load_steps=2 format=3 uid="uid://bl8u61qkkco2e"]
+
+[ext_resource type="Script" uid="uid://klllhvjuevmi" path="res://MajorSystems/UnitSystems/JobSystems/JobData.gd" id="1_46erf"]
+
+[resource]
+script = ExtResource("1_46erf")
+job_id = "allrounder"
+display_name = "All Rounder"
+description = "All Rounder"
+growth_rates = {
+0: 0.5,
+1: 0.5,
+2: 0.5,
+3: 0.5,
+4: 0.5,
+5: 0.5,
+6: 0.01,
+7: 0.01,
+8: 0.1
+}
+metadata/_custom_type_script = "uid://klllhvjuevmi"

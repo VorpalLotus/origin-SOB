@@ -1,0 +1,9 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://cmdcdk6hjtbd7"]
+
+[ext_resource type="Texture2D" uid="uid://bd42v3ley3sjc" path="res://Assets/Menu3.png" id="1_3rdny"]
+
+[resource]
+texture = ExtResource("1_3rdny")
+texture_margin_left = 142.0
+texture_margin_right = 122.0
+expand_margin_left = 15.0

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="JobData" load_steps=2 format=3 uid="uid://bsd2djjqjnok"]
+
+[ext_resource type="Script" uid="uid://klllhvjuevmi" path="res://MajorSystems/UnitSystems/JobSystems/JobData.gd" id="1_7eg64"]
+
+[resource]
+script = ExtResource("1_7eg64")
+job_id = "Defender"
+display_name = "Defender"
+description = "Defender"
+growth_rates = {
+0: 1.0,
+1: 0.8,
+2: 1.0,
+3: 0.1,
+4: 0.3,
+5: 0.3,
+6: 0.1,
+7: 0.1,
+8: 0.0
+}
+metadata/_custom_type_script = "uid://klllhvjuevmi"

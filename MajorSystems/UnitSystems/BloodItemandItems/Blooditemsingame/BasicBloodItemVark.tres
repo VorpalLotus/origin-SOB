@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="BloodItem" load_steps=2 format=3 uid="uid://blcef4rchmqm1"]
+
+[ext_resource type="Script" uid="uid://bnni7um0kobqd" path="res://MajorSystems/UnitSystems/BloodItemandItems/BloodItems.gd" id="1_ebvlp"]
+
+[resource]
+script = ExtResource("1_ebvlp")
+item_id = "VarkCommon"
+name = "Vark Low Quality"
+description = "a low powered Vark Item"
+rarity = 0
+primary_bloodline = "Vark"
+hp_bonus = 0
+power_bonus = 2
+defense_bonus = 1
+speed_bonus = 0
+intellect_bonus = 1
+ego_bonus = 0
+beauty_bonus = 0.0
+luck_bonus = 0
+base_value = 100
+value_modifier = 1.0
+granted_abilities = Array[String]([])
+passive_effects = Array[String]([])
+metadata/_custom_type_script = "uid://bnni7um0kobqd"

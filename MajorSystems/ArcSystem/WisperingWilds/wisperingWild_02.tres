@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SimpleStepResource" load_steps=2 format=3 uid="uid://w12764bqxn3r"]
+
+[ext_resource type="Script" uid="uid://7lb2bwcgmjtb" path="res://MajorSystems/ArcSystem/SimpleStepResource.gd" id="1_onpuj"]
+
+[resource]
+script = ExtResource("1_onpuj")
+is_final_step = false
+display_name = ""
+data_recruit_units = Array[String]([])
+data_extra = {}
+metadata/_custom_type_script = "uid://7lb2bwcgmjtb"

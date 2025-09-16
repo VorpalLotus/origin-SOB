@@ -1,0 +1,34 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cpey8tr4257is"]
+
+[resource]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"charm",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"compliment",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"gift",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"kiss",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"passion",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"seduce",
+"speed": 5.0
+}]

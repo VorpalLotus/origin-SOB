@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cng5qlslxe215"
+path="res://.godot/imported/Too Cool.mp3-9d2f6d9046d8dcd89281e8b1f93c31d5.mp3str"
+
+[deps]
+
+source_file="res://Artworkandresorces/Sounds/MusicBG/Too Cool.mp3"
+dest_files=["res://.godot/imported/Too Cool.mp3-9d2f6d9046d8dcd89281e8b1f93c31d5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

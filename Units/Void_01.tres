@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="UnitD2" load_steps=22 format=3 uid="uid://by8x4ewjxvwej"]
+
+[ext_resource type="Script" uid="uid://cyyta8yj4wxpb" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2.gd" id="1_12kyx"]
+[ext_resource type="Script" uid="uid://bish1u7uapx4n" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitResorces/UnitCharmHeartsTemplate.gd" id="1_uyohu"]
+[ext_resource type="Texture2D" uid="uid://ckcxrvvm5kw2o" path="res://Artworkandresorces/Void_01.png" id="2_m06kn"]
+[ext_resource type="Script" uid="uid://cewjssfves1og" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/JobUnitTemplate.gd" id="3_fl2gb"]
+[ext_resource type="Script" uid="uid://u7gdti0qhynr" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitResorces/UnitIdentityTemplate.gd" id="3_fwgwm"]
+[ext_resource type="SpriteFrames" uid="uid://cwefyroj0ov0l" path="res://Artworkandresorces/Void_01.tres" id="5_bdj0u"]
+[ext_resource type="Script" uid="uid://dm3hrf6e8tcbh" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitAITemplate.gd" id="5_fl2gb"]
+[ext_resource type="Script" uid="uid://c4inprlbpjmoi" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitRomanceTemplate.gd" id="6_m06kn"]
+[ext_resource type="Script" uid="uid://p0xx8smfi7fq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitStartingAbilitiesTemplate.gd" id="8_7rq8q"]
+[ext_resource type="Script" uid="uid://cprukykm0sdgi" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/ActiveAbility.gd" id="8_fl2gb"]
+[ext_resource type="Resource" uid="uid://bw1xb5d2m1wpt" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/InGameAbilities/Active/Fire_Bolt.tres" id="9_bdj0u"]
+[ext_resource type="Script" uid="uid://l6xmvom2diwo" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/PassiveAbilities.gd" id="9_m06kn"]
+[ext_resource type="Script" uid="uid://p113spu0v400" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitStatsTemplate.gd" id="9_x55cr"]
+[ext_resource type="Resource" uid="uid://npgiyh4yvsnk" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/InGameAbilities/Passive/PassiveSpeed.tres" id="10_fl2gb"]
+
+[sub_resource type="Resource" id="Resource_m06kn"]
+script = ExtResource("5_fl2gb")
+ai_type = "aggressive"
+retreat_hp_threshold = 2
+uses_abilities = true
+metadata/_custom_type_script = "uid://dm3hrf6e8tcbh"
+
+[sub_resource type="Resource" id="Resource_egt5u"]
+script = ExtResource("1_uyohu")
+starting_hearts = 3
+max_hearts = 5
+heart_capacity = 10
+initial_heart_exp = 0.0
+heart_bonus_from_traits = 0
+heart_regen_rate = 0.0
+charm_specialization = false
+metadata/_custom_type_script = "uid://bish1u7uapx4n"
+
+[sub_resource type="Resource" id="Resource_74y7h"]
+script = ExtResource("3_fwgwm")
+unit_title = "void"
+portrait = ExtResource("2_m06kn")
+icon = ExtResource("2_m06kn")
+unit_name = "void"
+is_recruitable = false
+always_recruited = false
+recruit_on_battle_end = false
+sprite_frames = ExtResource("5_bdj0u")
+sprite_frames_action = ExtResource("5_bdj0u")
+sprite_frames_charm = ExtResource("5_bdj0u")
+bloodline_id = "void"
+metadata/_custom_type_script = "uid://u7gdti0qhynr"
+
+[sub_resource type="Resource" id="Resource_cugh2"]
+script = ExtResource("3_fl2gb")
+job_id = "allrounder"
+metadata/_custom_type_script = "uid://cewjssfves1og"
+
+[sub_resource type="Resource" id="Resource_8x1jd"]
+script = ExtResource("6_m06kn")
+orientation = 0
+has_penis = false
+has_vagina = false
+penis_size = 1.0
+genital_depth = 1.0
+stamina = 0.5
+is_monogamous = false
+is_bonded_pair = false
+is_bonded_group = false
+represents_characters = Array[String]([])
+tags = Array[String]([])
+personal_preferences = Array[Resource]([])
+beauty_type = "hideous"
+personality_type = "cold"
+metadata/_custom_type_script = "uid://c4inprlbpjmoi"
+
+[sub_resource type="Resource" id="Resource_56yjm"]
+script = ExtResource("8_7rq8q")
+learned_active_abilities = Array[ExtResource("8_fl2gb")]([ExtResource("9_bdj0u")])
+learned_passive_abilities = Array[ExtResource("9_m06kn")]([ExtResource("10_fl2gb")])
+equipped_active_abilities = Array[ExtResource("8_fl2gb")]([ExtResource("9_bdj0u")])
+equipped_passive_abilities = Array[ExtResource("9_m06kn")]([ExtResource("10_fl2gb")])
+metadata/_custom_type_script = "uid://p0xx8smfi7fq"
+
+[sub_resource type="Resource" id="Resource_kj17a"]
+script = ExtResource("9_x55cr")
+base_stats = {
+"defense": 3,
+"ego": 1,
+"hp": 7,
+"intellect": 1,
+"luck": 1,
+"magica": 2,
+"movement": 3,
+"power": 4,
+"speed": 2
+}
+growth_rates = {
+"defense": 0.3,
+"ego": 0.3,
+"hp": 0.5,
+"intellect": 0.3,
+"luck": 0.1,
+"magica": 0.3,
+"movement": 0,
+"power": 0.3,
+"speed": 0.3
+}
+base_vision_range = 3
+base_detection_range = 3
+metadata/_custom_type_script = "uid://p113spu0v400"
+
+[resource]
+script = ExtResource("1_12kyx")
+unit_id = "Void_01"
+name = "Void_01"
+faction = "enemy"
+control_mode = "ai"
+template_version = "1.0"
+footprint_size = Vector2i(1, 1)
+sprite_resolution = "standard"
+stats_template = SubResource("Resource_kj17a")
+identity_component = SubResource("Resource_74y7h")
+job_component = SubResource("Resource_cugh2")
+romance_component = SubResource("Resource_8x1jd")
+starting_abilities = SubResource("Resource_56yjm")
+ai_component = SubResource("Resource_m06kn")
+charm_hearts_template = SubResource("Resource_egt5u")
+metadata/_custom_type_script = "uid://cyyta8yj4wxpb"

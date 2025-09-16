@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://33o83pvc62dq"]
+
+[ext_resource type="Script" uid="uid://bu050tnbhtmyc" path="res://MajorSystems/TilesandMovement/HighlightManager.gd" id="1_as0j6"]
+
+[node name="Highlightmanager" type="Node"]
+script = ExtResource("1_as0j6")

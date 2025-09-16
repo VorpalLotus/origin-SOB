@@ -1,0 +1,227 @@
+[gd_scene load_steps=4 format=3 uid="uid://bw5a7ivnhusw6"]
+
+[ext_resource type="Script" uid="uid://b10elgtqgcw3x" path="res://Scripts/UI/equipment/UnitEquipmentMenu.gd" id="1_gqcqc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k8e42"]
+bg_color = Color(0.2, 0.2, 0.25, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4, 0.4, 0.5, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gqcqc"]
+bg_color = Color(0.15, 0.15, 0.2, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.3, 0.3, 0.4, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="UnitEquipmentMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gqcqc")
+
+[node name="HSplitContainer" type="HSplitContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+split_offset = 400
+
+[node name="LeftPanel" type="Control" parent="HSplitContainer"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="UnitInfoPanel" type="Panel" parent="HSplitContainer/LeftPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_k8e42")
+
+[node name="UnitInfoContainer" type="VBoxContainer" parent="HSplitContainer/LeftPanel/UnitInfoPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="HeaderContainer" type="HBoxContainer" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+
+[node name="PortraitRect" type="TextureRect" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/HeaderContainer"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 5
+
+[node name="InfoContainer" type="VBoxContainer" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/HeaderContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="NameLabel" type="Label" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/HeaderContainer/InfoContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Unit Name"
+autowrap_mode = 3
+
+[node name="LevelLabel" type="Label" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/HeaderContainer/InfoContainer"]
+modulate = Color(0.8, 0.8, 0.8, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Level 1"
+
+[node name="BloodlineLabel" type="Label" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/HeaderContainer/InfoContainer"]
+modulate = Color(0.7, 0.7, 0.7, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Bloodline: Unknown"
+
+[node name="@HSeparator@66394" type="HSeparator" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer"]
+layout_mode = 2
+
+[node name="EquipmentLabel" type="Label" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Current Equipment:"
+
+[node name="EquipmentContainer" type="VBoxContainer" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer"]
+layout_mode = 2
+
+[node name="BloodItemSlot" type="Button" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/EquipmentContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Blood Item: None"
+
+[node name="Accessory1Slot" type="Button" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/EquipmentContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Accessory 1: None"
+
+[node name="Accessory2Slot" type="Button" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/EquipmentContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Accessory 2: None"
+
+[node name="@HSeparator@66395" type="HSeparator" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer"]
+layout_mode = 2
+
+[node name="StatsLabel" type="Label" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Statistics:"
+
+[node name="StatsContainer" type="VBoxContainer" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BaseStatsLabel" type="Label" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/StatsContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Base Stats:
+HP: 100
+Power: 10
+Defense: 8"
+
+[node name="EquipmentStatsLabel" type="Label" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/StatsContainer"]
+modulate = Color(0.7, 1, 0.7, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Equipment Bonus:
+HP: +0
+Power: +0
+Defense: +0"
+
+[node name="TotalStatsLabel" type="Label" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer/StatsContainer"]
+modulate = Color(1, 1, 0.7, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Total Stats:
+HP: 100
+Power: 10
+Defense: 8"
+
+[node name="CloseButton" type="Button" parent="HSplitContainer/LeftPanel/UnitInfoPanel/UnitInfoContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Close"
+
+[node name="RightPanel" type="Control" parent="HSplitContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="InventoryPanel" type="Panel" parent="HSplitContainer/RightPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_gqcqc")
+
+[node name="InventoryContainer" type="VBoxContainer" parent="HSplitContainer/RightPanel/InventoryPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="InventoryLabel" type="Label" parent="HSplitContainer/RightPanel/InventoryPanel/InventoryContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Army Inventory"
+horizontal_alignment = 1
+
+[node name="InventoryTabs" type="TabContainer" parent="HSplitContainer/RightPanel/InventoryPanel/InventoryContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+current_tab = 0
+
+[node name="BloodItems" type="Control" parent="HSplitContainer/RightPanel/InventoryPanel/InventoryContainer/InventoryTabs"]
+layout_mode = 2
+metadata/_tab_name = "Blood Items"
+metadata/_tab_index = 0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HSplitContainer/RightPanel/InventoryPanel/InventoryContainer/InventoryTabs/BloodItems"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="BloodItemsList" type="VBoxContainer" parent="HSplitContainer/RightPanel/InventoryPanel/InventoryContainer/InventoryTabs/BloodItems/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Accessories" type="Control" parent="HSplitContainer/RightPanel/InventoryPanel/InventoryContainer/InventoryTabs"]
+visible = false
+layout_mode = 2
+metadata/_tab_name = "Accessories"
+metadata/_tab_index = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HSplitContainer/RightPanel/InventoryPanel/InventoryContainer/InventoryTabs/Accessories"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="AccessoriesList" type="VBoxContainer" parent="HSplitContainer/RightPanel/InventoryPanel/InventoryContainer/InventoryTabs/Accessories/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3

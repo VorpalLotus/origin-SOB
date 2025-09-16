@@ -1,0 +1,130 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="SOBLOM 2D"
+config/features=PackedStringArray("4.4", "Forward Plus")
+boot_splash/bg_color=Color(0.494118, 0.909804, 0.494118, 0.623529)
+
+[autoload]
+
+EventBus="*res://MajorSystems/Buses/EventBus.gd"
+SaveLoadCoordinator="res://MajorSystems/Globals/SaveLoadCoordinator.gd"
+RecruitmentSystem="*res://MajorSystems/Recruitments/RecruitmentSystem.gd"
+ArmyManager="*res://MajorSystems/DeploymentSystem/ArmyManager.gd"
+GameUnitFactory="*res://MajorSystems/UnitSystems/TempleteSystemD2/GameUnitFactory.gd"
+UnitNodeRegistry="*res://MajorSystems/UnitSystems/UnitNodeRegistry.gd"
+MapRegistry="*res://scenes/Maps/MapRegistry.gd"
+DataManager="*res://Data/DataManager.gd"
+ArcManager="*res://MajorSystems/ArcSystem/ArcManager.gd"
+GlobalGameState="*res://MajorSystems/Globals/GlobalGameState.gd"
+ArmyInventory="*res://Scripts/UI/ArmyInventory.gd"
+BondBoardManager="*res://MajorSystems/BondingUnits/BondBoardManager.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+mouse_cursor/custom_image="uid://b81isqy5wdbi3"
+mouse_cursor/custom_image_hotspot=Vector2(32, 0)
+
+[editor_plugins]
+
+enabled=PackedStringArray()
+
+[file_customization]
+
+folder_colors={
+"res://Animations/": "pink",
+"res://Animations/Bond/": "blue",
+"res://Animations/Combat/": "red",
+"res://Animations/Movement/": "green",
+"res://Artworkandresorces/": "orange",
+"res://Artworkandresorces/Effect and FX Pixel/Free/Part 1/": "red",
+"res://Artworkandresorces/Effect and FX Pixel/Free/Part 2/": "blue",
+"res://Artworkandresorces/Maptiles/": "green",
+"res://Artworkandresorces/Sounds/": "red",
+"res://Artworkandresorces/UIAssetsart/": "teal",
+"res://Assets/": "gray",
+"res://AudioResourses/": "yellow",
+"res://Data/": "red",
+"res://EnemiesRes/": "red",
+"res://MajorSystems/": "teal",
+"res://MajorSystems/Animations/": "green",
+"res://MajorSystems/ArcSystem/": "orange",
+"res://MajorSystems/ArcSystem/WisperingWilds/": "green",
+"res://MajorSystems/BattleSystems.CombatSystem/": "red",
+"res://MajorSystems/BattleSystems.CombatSystem/CombatComponents/": "green",
+"res://MajorSystems/BondingUnits/": "pink",
+"res://MajorSystems/Buses/": "purple",
+"res://MajorSystems/DeploymentSystem/": "gray",
+"res://MajorSystems/GameControls/": "orange",
+"res://MajorSystems/Globals/": "purple",
+"res://MajorSystems/InjectingDependents/": "pink",
+"res://MajorSystems/Pregnanacy/": "blue",
+"res://MajorSystems/Recruitments/": "purple",
+"res://MajorSystems/Selectionandmenu/": "yellow",
+"res://MajorSystems/Selectionandmenu/SelectionControllerChildern/": "blue",
+"res://MajorSystems/SettingSystems/": "green",
+"res://MajorSystems/Statsstuff/": "purple",
+"res://MajorSystems/Systems/": "blue",
+"res://MajorSystems/TurnsandActions/": "orange",
+"res://MajorSystems/UISystems/UnitActionMenuHandlers/": "gray",
+"res://MajorSystems/UnitSystems/": "yellow",
+"res://MajorSystems/UnitSystems/BloodItemandItems/": "red",
+"res://MajorSystems/UnitSystems/BloodItemandItems/Blooditemsingame/Scionsstuff/": "orange",
+"res://MajorSystems/UnitSystems/ClassSystems/ClassManager.gd": "red",
+"res://MajorSystems/UnitSystems/EquipmentSystem/": "teal",
+"res://MajorSystems/UnitSystems/ProximitySystems/": "gray",
+"res://MajorSystems/UnitSystems/RomanticBondSystems/": "pink",
+"res://MajorSystems/UnitSystems/StatusEffectsSystem/": "green",
+"res://MajorSystems/UnitSystems/TempleteSystemD2/": "teal",
+"res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/": "purple",
+"res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/": "red",
+"res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Runtime/": "blue",
+"res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/": "orange",
+"res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/": "green",
+"res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/InGameAbilities/": "yellow",
+"res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitResorces/MadeCharacters/": "yellow",
+"res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/UnitResorces/MadeCharacters/Chelsey.tres": "purple",
+"res://MajorSystems/UnlockingBondingUnits/": "pink",
+"res://Scripts/": "purple",
+"res://Scripts/story/dialogue/": "blue",
+"res://Scripts/story/dialogue/Merchents/": "orange",
+"res://Scripts/story/dialogue/Messengers/": "gray",
+"res://Scripts/story/dialogue/UnitDialogue/": "purple",
+"res://Scripts/story/storymap/": "green",
+"res://Texture/": "green",
+"res://Units/": "purple",
+"res://characters/": "blue",
+"res://icons/": "pink",
+"res://scenes/": "orange",
+"res://scenes/Maps/": "teal",
+"res://scenes/Testing/": "blue",
+"res://scenes/Tools/": "purple",
+"res://ui/": "blue"
+}
+
+[input]
+
+close_current_menu()={
+"deadzone": 0.2,
+"events": []
+}
+toggle_grid={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":71,"key_label":0,"unicode":103,"location":0,"echo":false,"script":null)
+]
+}
+
+[rendering]
+
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)

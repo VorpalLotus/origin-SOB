@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bgrcvr7tcqwn4"
+path="res://.godot/imported/368511__jofae__8-bit-fireball.mp3-90b1b304dafb9f598b5a853a69c922b1.mp3str"
+
+[deps]
+
+source_file="res://Artworkandresorces/Sounds/Abilities and effects/368511__jofae__8-bit-fireball.mp3"
+dest_files=["res://.godot/imported/368511__jofae__8-bit-fireball.mp3-90b1b304dafb9f598b5a853a69c922b1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

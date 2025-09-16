@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BloodlineData" load_steps=3 format=3 uid="uid://c0re0tb457txh"]
+
+[ext_resource type="Script" uid="uid://bne1fkqbqy7sq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlines.gd" id="1_60cip"]
+[ext_resource type="Texture2D" uid="uid://b1jbsob3cy2ts" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/Curio.png" id="2_vi3jm"]
+
+[resource]
+script = ExtResource("1_60cip")
+name = "Curio"
+bloodline_id = "Curio"
+description = "The Curio bloodline embodies insatiable curiosity, born from gods of wonder, whimsy, and dangerous questions. Their power twists reality through imagination and insight unraveling secrets."
+symbol = ExtResource("2_vi3jm")
+shared_resources = Array[Resource]([])
+metadata/_custom_type_script = "uid://bne1fkqbqy7sq"

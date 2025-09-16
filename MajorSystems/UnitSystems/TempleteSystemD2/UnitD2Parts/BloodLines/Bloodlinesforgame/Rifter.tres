@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BloodlineData" load_steps=3 format=3 uid="uid://cyy1573tb66tc"]
+
+[ext_resource type="Script" uid="uid://bne1fkqbqy7sq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlines.gd" id="1_xl1yx"]
+[ext_resource type="Texture2D" uid="uid://mj44lc237j37" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/Rifter.png" id="2_p328q"]
+
+[resource]
+script = ExtResource("1_xl1yx")
+name = "Rifter"
+bloodline_id = "Rifter"
+description = "The Rifter bloodline moves through shadows, silence, and the spaces between. Their power dissolves what holds, pulling everything toward distance, forgetting, and the edges of elsewhere."
+symbol = ExtResource("2_p328q")
+shared_resources = Array[Resource]([])
+metadata/_custom_type_script = "uid://bne1fkqbqy7sq"

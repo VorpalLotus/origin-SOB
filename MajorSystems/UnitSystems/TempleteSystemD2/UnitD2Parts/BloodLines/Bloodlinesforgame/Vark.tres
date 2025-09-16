@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BloodlineData" load_steps=3 format=3 uid="uid://djk76jrvnaacn"]
+
+[ext_resource type="Script" uid="uid://bne1fkqbqy7sq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlines.gd" id="1_jck3h"]
+[ext_resource type="Texture2D" uid="uid://ci21jkgcd1mfp" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/Vark.png" id="2_rdb4e"]
+
+[resource]
+script = ExtResource("1_jck3h")
+name = "Vark"
+bloodline_id = "Vark"
+description = "The Vark bloodline channels the force of dominance, control, and conquest. Their power asserts through strength, command, and the relentless will to rise above all others."
+symbol = ExtResource("2_rdb4e")
+shared_resources = Array[Resource]([])
+metadata/_custom_type_script = "uid://bne1fkqbqy7sq"

@@ -1,0 +1,108 @@
+[gd_scene load_steps=2 format=3 uid="uid://boy0et45db4d8"]
+
+[ext_resource type="Script" uid="uid://dhnjck8noqqkd" path="res://ui/character/CharacterSheet.gd" id="1_w2rp8"]
+
+[node name="CharacterSheet" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w2rp8")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+horizontal_scroll_mode = 0
+
+[node name="ContentContainer" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 15
+
+[node name="HeaderContainer" type="HBoxContainer" parent="ScrollContainer/ContentContainer"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="PortraitRect" type="TextureRect" parent="ScrollContainer/ContentContainer/HeaderContainer"]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="ScrollContainer/ContentContainer/HeaderContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "Character Name"
+vertical_alignment = 1
+
+[node name="SeparatorStats" type="HSeparator" parent="ScrollContainer/ContentContainer"]
+layout_mode = 2
+
+[node name="StatsContainer" type="VBoxContainer" parent="ScrollContainer/ContentContainer"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="StatsHeader" type="Label" parent="ScrollContainer/ContentContainer/StatsContainer"]
+modulate = Color(0.8, 0.8, 1, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Statistics"
+
+[node name="StatsList" type="VBoxContainer" parent="ScrollContainer/ContentContainer/StatsContainer"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="SeparatorIdentity" type="HSeparator" parent="ScrollContainer/ContentContainer"]
+layout_mode = 2
+
+[node name="IdentityContainer" type="VBoxContainer" parent="ScrollContainer/ContentContainer"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="IdentityHeader" type="Label" parent="ScrollContainer/ContentContainer/IdentityContainer"]
+modulate = Color(1, 0.8, 0.8, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Identity"
+
+[node name="IdentityList" type="VBoxContainer" parent="ScrollContainer/ContentContainer/IdentityContainer"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="SeparatorAbilities" type="HSeparator" parent="ScrollContainer/ContentContainer"]
+layout_mode = 2
+
+[node name="AbilitiesContainer" type="VBoxContainer" parent="ScrollContainer/ContentContainer"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="AbilitiesHeader" type="Label" parent="ScrollContainer/ContentContainer/AbilitiesContainer"]
+modulate = Color(0.8, 1, 0.8, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Abilities"
+
+[node name="AbilitiesList" type="VBoxContainer" parent="ScrollContainer/ContentContainer/AbilitiesContainer"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="SeparatorStatus" type="HSeparator" parent="ScrollContainer/ContentContainer"]
+layout_mode = 2
+
+[node name="StatusContainer" type="VBoxContainer" parent="ScrollContainer/ContentContainer"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="StatusHeader" type="Label" parent="ScrollContainer/ContentContainer/StatusContainer"]
+modulate = Color(1, 1, 0.8, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Status"
+
+[node name="StatusList" type="VBoxContainer" parent="ScrollContainer/ContentContainer/StatusContainer"]
+layout_mode = 2
+theme_override_constants/separation = 3

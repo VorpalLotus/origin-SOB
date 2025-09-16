@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bd7xfoykdivcg"]
+
+[ext_resource type="Script" uid="uid://ccqb6fx3cc8et" path="res://MajorSystems/DeploymentSystem/DeploymentSystem.gd" id="1_vwg8j"]
+
+[node name="DeploymentSystem" type="Node"]
+script = ExtResource("1_vwg8j")

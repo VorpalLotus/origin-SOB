@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="SimpleArcResource" load_steps=4 format=3 uid="uid://brrmoofl1jn7v"]
+
+[ext_resource type="Script" uid="uid://bm3fdqp2tngay" path="res://MajorSystems/ArcSystem/SimpleArcResource.gd" id="1_xvgwt"]
+[ext_resource type="Script" uid="uid://7lb2bwcgmjtb" path="res://MajorSystems/ArcSystem/SimpleStepResource.gd" id="2_lcifv"]
+[ext_resource type="Resource" uid="uid://yblfcfw3302t" path="res://MajorSystems/ArcSystem/WisperingWilds/WisperingWilds_01.tres" id="3_0ipaq"]
+
+[resource]
+script = ExtResource("1_xvgwt")
+arc_id = "WisperingWildsPart_01"
+arc_name = "Wispering Wilds"
+description = "The Ciruo"
+is_starter_arc = true
+required_completed_arcs = Array[String]([])
+unlock_message = ""
+steps = Array[ExtResource("2_lcifv")]([null, ExtResource("3_0ipaq"), null, null, null, null, null, null])
+reward_units = Array[String]([])
+unlocks_arcs = Array[String]([])
+display_color = Color(0, 0.878143, 0.448065, 1)
+estimated_battles = 3
+difficulty_stars = 1
+metadata/_custom_type_script = "uid://bm3fdqp2tngay"

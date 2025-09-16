@@ -1,0 +1,200 @@
+[gd_scene load_steps=32 format=4 uid="uid://dext0lmj6errl"]
+
+[ext_resource type="Script" uid="uid://bwahf4e7pckew" path="res://MajorSystems/MapSystems/BattleMap.gd" id="1_uqxg8"]
+[ext_resource type="AudioStream" uid="uid://dicnw0h8pgp40" path="res://Artworkandresorces/Sounds/MusicBG/District Four.mp3" id="2_1k4j6"]
+[ext_resource type="PackedScene" uid="uid://h0b5gep8uqid" path="res://MajorSystems/Systems/TileManager.tscn" id="2_afoku"]
+[ext_resource type="Script" uid="uid://biv2iohfdn3xs" path="res://scenes/Maps/BattleConfig.gd" id="3_05f5y"]
+[ext_resource type="PackedScene" uid="uid://c207lhax3icev" path="res://MajorSystems/Systems/DeploymentSystem.tscn" id="3_mv5ls"]
+[ext_resource type="Script" uid="uid://dfgk1xe4k17l6" path="res://MajorSystems/DeploymentSystem/DeploymentArea.gd" id="3_yyyl1"]
+[ext_resource type="Script" uid="uid://bwr2ycct6gmdo" path="res://scenes/Tools/EnemySpawnPoint.gd" id="4_4mcx7"]
+[ext_resource type="Script" uid="uid://n8rg13c336fk" path="res://scenes/Maps/TileMapGrid.gd" id="4_di2eu"]
+[ext_resource type="PackedScene" uid="uid://33o83pvc62dq" path="res://MajorSystems/Systems/Highlightmanager.tscn" id="4_mv5ls"]
+[ext_resource type="Texture2D" uid="uid://ccat4kwh644tl" path="res://Texture/Tiles/Forest.png" id="5_1k4j6"]
+[ext_resource type="PackedScene" uid="uid://cc1b7nup26l5w" path="res://MajorSystems/Systems/TileEffectsSystem.tscn" id="5_sam55"]
+[ext_resource type="Texture2D" uid="uid://c8t25g1038smn" path="res://Texture/Tiles/Grass.png" id="6_05f5y"]
+[ext_resource type="PackedScene" uid="uid://cm5f3n5hm8b6x" path="res://MajorSystems/Systems/XPSystem.tscn" id="6_mv5ls"]
+[ext_resource type="PackedScene" uid="uid://dms18jqfjxd68" path="res://MajorSystems/Systems/UnitSpawner.tscn" id="8_mv5ls"]
+[ext_resource type="PackedScene" uid="uid://b2cgq48mgxhlg" path="res://MajorSystems/UISystems/UIRootSettings.tscn" id="9_3mf6q"]
+[ext_resource type="PackedScene" uid="uid://crnufc36klep1" path="res://MajorSystems/Systems/BattleAnimationManager.tscn" id="9_mjn05"]
+[ext_resource type="PackedScene" uid="uid://c8s7nppf8vvey" path="res://scenes/UnitActionMenu.tscn" id="9_y7mrd"]
+[ext_resource type="PackedScene" uid="uid://bppq8p4xept4i" path="res://MajorSystems/Selectionandmenu/SelectionController.tscn" id="11_y7mrd"]
+[ext_resource type="PackedScene" uid="uid://c2ewv6gsa2waq" path="res://ui/Menus/CombatSystem.tscn" id="12_tysm8"]
+[ext_resource type="Script" uid="uid://pc2inlkbce8c" path="res://Scripts/story/storymap/CameraController.gd" id="13_mv5ls"]
+[ext_resource type="Script" uid="uid://tqtveiiokmw7" path="res://scenes/Maps/BattleAssembler.gd" id="15_wwcae"]
+[ext_resource type="PackedScene" uid="uid://b16trhkg1lu4" path="res://MajorSystems/Systems/EnemyManager.tscn" id="16_tysm8"]
+[ext_resource type="PackedScene" uid="uid://dslu0m816tph1" path="res://MajorSystems/Systems/CombatInputHandler.tscn" id="20_3mf6q"]
+
+[sub_resource type="Resource" id="Resource_lwbi5"]
+script = ExtResource("3_05f5y")
+map_name = "Firstmap"
+map_id = "FirstMap"
+skip_deployment = false
+min_deployment = 1
+max_deployment = 8
+victory_condition = "Defeat All"
+fog_of_war = false
+weather_enabled = false
+ai_behavior = "Balanced"
+enable_animations = true
+enable_unit_spawning = true
+auto_start = true
+battle_music = ExtResource("2_1k4j6")
+metadata/_custom_type_script = "uid://biv2iohfdn3xs"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_05f5y"]
+resource_name = "Forest"
+texture = ExtResource("5_1k4j6")
+texture_region_size = Vector2i(256, 256)
+0:0/0 = 0
+0:0/0/custom_data_0 = "Forest"
+0:0/0/custom_data_1 = true
+0:0/0/custom_data_2 = 2
+0:0/0/custom_data_3 = 2
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lwbi5"]
+resource_name = "Grass"
+texture = ExtResource("6_05f5y")
+texture_region_size = Vector2i(256, 256)
+0:0/0 = 0
+0:0/0/custom_data_0 = "Grass"
+0:0/0/custom_data_1 = true
+0:0/0/custom_data_2 = 1
+
+[sub_resource type="TileSet" id="TileSet_3mf6q"]
+tile_size = Vector2i(256, 256)
+physics_layer_0/collision_layer = 1
+custom_data_layer_0/name = "Type"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "Passable"
+custom_data_layer_1/type = 1
+custom_data_layer_2/name = "move_cost"
+custom_data_layer_2/type = 2
+custom_data_layer_3/name = "defense_bonus"
+custom_data_layer_3/type = 2
+custom_data_layer_4/name = "is_healing_zone"
+custom_data_layer_4/type = 1
+custom_data_layer_5/name = "is_haszard"
+custom_data_layer_5/type = 1
+custom_data_layer_6/name = "is_objective"
+custom_data_layer_6/type = 1
+sources/1 = SubResource("TileSetAtlasSource_05f5y")
+sources/2 = SubResource("TileSetAtlasSource_lwbi5")
+
+[sub_resource type="TileSet" id="TileSet_di2eu"]
+tile_size = Vector2i(1024, 1024)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tysm8"]
+size = Vector2(265.25, 271.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1k4j6"]
+size = Vector2(256, 256)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sam55"]
+size = Vector2(8837, 5535.5)
+
+[node name="SimpleTestMap" type="Node2D"]
+script = ExtResource("1_uqxg8")
+config = SubResource("Resource_lwbi5")
+
+[node name="TileGrid" type="Node2D" parent="." node_paths=PackedStringArray("terrain_layer", "effects_layer", "fog_layer")]
+script = ExtResource("4_di2eu")
+terrain_layer = NodePath("TerrainLayer")
+effects_layer = NodePath("EffectsLayer")
+fog_layer = NodePath("FogLayer")
+metadata/_custom_type_script = "uid://n8rg13c336fk"
+
+[node name="TerrainLayer" type="TileMapLayer" parent="TileGrid"]
+tile_map_data = PackedByteArray("AAAAAAAAAQAAAAAAAAABAAAAAQAAAAAAAAACAAAAAQAAAAAAAAAFAAAAAQAAAAAAAAAGAAAAAQAAAAAAAAAGAAEAAQAAAAAAAAAFAAEAAQAAAAAAAAAEAAEAAgAAAAAAAAAEAAAAAgAAAAAAAAADAAAAAgAAAAAAAAADAAEAAgAAAAAAAAACAAEAAgAAAAAAAAAAAAEAAgAAAAAAAAABAAEAAgAAAAAAAAAAAAIAAgAAAAAAAAABAAIAAgAAAAAAAAACAAIAAgAAAAAAAAADAAIAAgAAAAAAAAAEAAIAAgAAAAAAAAAFAAIAAgAAAAAAAAAGAAIAAgAAAAAAAAAHAAMAAgAAAAAAAAAGAAMAAgAAAAAAAAAFAAMAAgAAAAAAAAAEAAMAAgAAAAAAAAADAAMAAgAAAAAAAAACAAMAAgAAAAAAAAABAAMAAgAAAAAAAAAAAAMAAgAAAAAAAAAAAAQAAgAAAAAAAAABAAQAAgAAAAAAAAACAAQAAgAAAAAAAAAHAAAAAgAAAAAAAAAHAAIAAgAAAAAAAAAFAAQAAgAAAAAAAAAGAAQAAgAAAAAAAAAEAAQAAgAAAAAAAAADAAQAAgAAAAAAAAADAAUAAgAAAAAAAAABAAUAAgAAAAAAAAACAAUAAgAAAAAAAAAAAAUAAgAAAAAAAAAFAAUAAgAAAAAAAAAGAAUAAgAAAAAAAAAEAAUAAgAAAAAAAAA=")
+tile_set = SubResource("TileSet_3mf6q")
+
+[node name="OverlayLayer" type="TileMapLayer" parent="TileGrid"]
+tile_set = SubResource("TileSet_di2eu")
+
+[node name="EffectsLayer" type="TileMapLayer" parent="TileGrid"]
+
+[node name="FogLayer" type="TileMapLayer" parent="TileGrid"]
+
+[node name="Deployment1" type="Area2D" parent="."]
+position = Vector2(512, 512)
+priority = 2
+script = ExtResource("3_yyyl1")
+id = "deployment_huge1"
+size = Vector2i(3, 3)
+tiles = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(0, 1), Vector2i(0, 2), Vector2i(1, 1), Vector2i(1, 2), Vector2i(2, 1), Vector2i(2, 2)])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Deployment1"]
+z_index = 1
+position = Vector2(-107, -97)
+scale = Vector2(3, 3)
+shape = SubResource("RectangleShape2D_tysm8")
+one_way_collision_margin = 128.0
+debug_color = Color(0.501072, 0.47418, 0.874813, 0.42)
+
+[node name="Deployment2" type="Area2D" parent="."]
+position = Vector2(768, 256)
+priority = 1
+script = ExtResource("3_yyyl1")
+id = "DeploymentLarge1"
+size = Vector2i(2, 2)
+tiles = Array[Vector2i]([Vector2i(3, 0), Vector2i(4, 0), Vector2i(3, 1), Vector2i(4, 1)])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Deployment2"]
+z_index = 1
+position = Vector2(256, 0)
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_tysm8")
+one_way_collision_margin = 128.0
+debug_color = Color(0.501072, 0.47418, 0.874813, 0.42)
+
+[node name="Deployment3" type="Area2D" parent="."]
+position = Vector2(512, 760)
+script = ExtResource("3_yyyl1")
+id = "Deployment3"
+tiles = Array[Vector2i]([Vector2i(1, 3)])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Deployment3"]
+z_index = 2
+position = Vector2(-128, 136)
+shape = SubResource("RectangleShape2D_1k4j6")
+one_way_collision_margin = 128.0
+debug_color = Color(0.69832, 0.45424, 0.522212, 0.42)
+
+[node name="EmemySpawns" type="Node2D" parent="."]
+
+[node name="Void_01" type="Node2D" parent="EmemySpawns"]
+position = Vector2(1792, 1792)
+script = ExtResource("4_4mcx7")
+enemy_template_id = "Void_01"
+auto_spawn_on_ready = true
+
+[node name="CameraBounds" type="Area2D" parent="."]
+z_index = -3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CameraBounds"]
+visible = false
+z_index = -3
+position = Vector2(1024, 1285)
+shape = SubResource("RectangleShape2D_sam55")
+
+[node name="Camera2D" type="Camera2D" parent="." node_paths=PackedStringArray("bounds_node")]
+script = ExtResource("13_mv5ls")
+bounds_node = NodePath("../CameraBounds/CollisionShape2D")
+
+[node name="BattleAssembler" type="Node" parent="."]
+script = ExtResource("15_wwcae")
+systems_container_path = NodePath("../Systems")
+ui_root_scene = ExtResource("9_3mf6q")
+tile_manager_scene = ExtResource("2_afoku")
+highlight_manager_scene = ExtResource("4_mv5ls")
+unit_spawner_scene = ExtResource("8_mv5ls")
+selection_controller_scene = ExtResource("11_y7mrd")
+unit_action_menu_scene = ExtResource("9_y7mrd")
+deployment_system_scene = ExtResource("3_mv5ls")
+enemy_manager_scene = ExtResource("16_tysm8")
+combat_system_scene = ExtResource("12_tysm8")
+combat_input_handler_scene = ExtResource("20_3mf6q")
+tile_effect_system_scene = ExtResource("5_sam55")
+xp_system_scene = ExtResource("6_mv5ls")
+battle_animation_manager_scene = ExtResource("9_mjn05")
+
+[node name="Systems" type="Node" parent="."]

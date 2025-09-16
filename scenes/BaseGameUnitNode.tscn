@@ -1,0 +1,62 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmojcujim2c7y"]
+
+[ext_resource type="Script" uid="uid://cifmduvh83iag" path="res://MajorSystems/UnitSystems/RunTimeState/BaseGameUnitNode.gd" id="1_4snjd"]
+
+[node name="BaseGameUnitNode" type="Node2D" node_paths=PackedStringArray("name_label", "health_container", "shield_container", "health_text_label", "shield_text_label", "hearts_container", "hearts_text_label")]
+script = ExtResource("1_4snjd")
+name_label = NodePath("UIContainer/name_label")
+health_container = NodePath("UIContainer/health_bar")
+shield_container = NodePath("UIContainer/shield_bar")
+health_text_label = NodePath("UIContainer/Health")
+shield_text_label = NodePath("UIContainer/Shield")
+hearts_container = NodePath("UIContainer/Hearts_container")
+hearts_text_label = NodePath("UIContainer/CharmHearts")
+
+[node name="sprite_body_static" type="Sprite2D" parent="."]
+
+[node name="UIContainer" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="name_label" type="Label" parent="UIContainer"]
+layout_mode = 0
+offset_top = -30.0
+offset_right = 1.0
+offset_bottom = -7.0
+horizontal_alignment = 1
+
+[node name="health_bar" type="Control" parent="UIContainer"]
+anchors_preset = 0
+offset_left = -25.0
+offset_top = 35.0
+offset_right = 25.0
+offset_bottom = 62.0
+
+[node name="shield_bar" type="Control" parent="UIContainer"]
+anchors_preset = 0
+offset_left = -25.0
+offset_top = 45.0
+offset_right = 25.0
+offset_bottom = 72.0
+
+[node name="Health" type="Label" parent="UIContainer"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Shield" type="Label" parent="UIContainer"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="CharmHearts" type="Label" parent="UIContainer"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Hearts_container" type="Control" parent="UIContainer"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0

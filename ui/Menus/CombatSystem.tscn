@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c2ewv6gsa2waq"]
+
+[ext_resource type="Script" uid="uid://c128u0dsj85wf" path="res://MajorSystems/BattleSystems.CombatSystem/CombatSystem.gd" id="1_trmmi"]
+
+[node name="CombatSystem" type="Node"]
+script = ExtResource("1_trmmi")

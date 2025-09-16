@@ -1,0 +1,109 @@
+[gd_resource type="SpriteFrames" load_steps=16 format=3 uid="uid://dtcvoip6eb0iu"]
+
+[ext_resource type="Texture2D" uid="uid://bq8ceve8rtiy7" path="res://Artworkandresorces/Effect and FX Pixel/Free/Part 12/576.png" id="1_tfswt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_togm0"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(0, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hul32"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(64, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_po47e"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(128, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6xsdx"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(192, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ye1jw"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(256, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlcua"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(320, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3sskp"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(384, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bnaig"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(448, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hs61y"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(512, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ya5m0"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(576, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kv548"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(640, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pi46p"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(704, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yxuwy"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(768, 128, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bxif6"]
+atlas = ExtResource("1_tfswt")
+region = Rect2(832, 128, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_togm0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hul32")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_po47e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6xsdx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ye1jw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlcua")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3sskp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bnaig")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hs61y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ya5m0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kv548")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pi46p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yxuwy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bxif6")
+}],
+"loop": true,
+"name": &"new_animation",
+"speed": 5.0
+}]

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cyjo8x32wb36v"]
+
+[ext_resource type="Script" uid="uid://bxvwto48t1bth" path="res://testingui.gd" id="1_75pup"]
+
+[node name="Node" type="Node"]
+script = ExtResource("1_75pup")

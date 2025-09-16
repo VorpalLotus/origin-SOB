@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BloodlineData" load_steps=3 format=3 uid="uid://dg1uxpb2wyy3o"]
+
+[ext_resource type="Script" uid="uid://bne1fkqbqy7sq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlines.gd" id="1_ejnkp"]
+[ext_resource type="Texture2D" uid="uid://bg2s7gwd5yeam" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/Creator.png" id="2_bwyl2"]
+
+[resource]
+script = ExtResource("1_ejnkp")
+name = "Fate"
+bloodline_id = "Creator"
+description = "The Domain of Fate."
+symbol = ExtResource("2_bwyl2")
+shared_resources = Array[Resource]([])
+metadata/_custom_type_script = "uid://bne1fkqbqy7sq"

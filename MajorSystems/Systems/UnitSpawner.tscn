@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dms18jqfjxd68"]
+
+[ext_resource type="Script" uid="uid://chgllfgub2qtf" path="res://MajorSystems/DeploymentSystem/UnitSpawner.gd" id="1_pu54s"]
+
+[node name="UnitSpawner" type="Node"]
+script = ExtResource("1_pu54s")

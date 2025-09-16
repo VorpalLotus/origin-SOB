@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BloodlineData" load_steps=3 format=3 uid="uid://2vk0jmjf2pbu"]
+
+[ext_resource type="Script" uid="uid://bne1fkqbqy7sq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlines.gd" id="1_3mor8"]
+[ext_resource type="Texture2D" uid="uid://c2ryha42jkroo" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/Luminous.png" id="2_q1ge0"]
+
+[resource]
+script = ExtResource("1_3mor8")
+name = "Luminous"
+bloodline_id = "Luminous"
+description = "The Luminous bloodline radiates order, purity, and unwavering purpose. Their power inspires devotion, overrides doubt, and spreads through doctrine, sacrifice, and the promise of absolute clarity."
+symbol = ExtResource("2_q1ge0")
+shared_resources = Array[Resource]([])
+metadata/_custom_type_script = "uid://bne1fkqbqy7sq"

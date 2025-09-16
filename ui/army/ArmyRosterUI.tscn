@@ -1,0 +1,149 @@
+[gd_scene load_steps=10 format=3 uid="uid://bgegsyhqfi5ah"]
+
+[ext_resource type="Script" uid="uid://caa3ao6r5p3d3" path="res://ui/army/ArmyRosterUI.gd" id="1_c68ny"]
+[ext_resource type="Theme" uid="uid://ducyxolh8a4f6" path="res://Artworkandresorces/uiThemes/UIPopupmenu.tres" id="1_gsd41"]
+[ext_resource type="FontFile" uid="uid://cjmllnsspfm5v" path="res://Assets/Type/CormorantInfant-BoldItalic.ttf" id="2_c68ny"]
+[ext_resource type="FontFile" uid="uid://c6uofbrk3soks" path="res://Assets/Type/CormorantInfant-Bold.ttf" id="2_cvj3c"]
+[ext_resource type="PackedScene" uid="uid://udheh7jf1n25" path="res://ui/army/UnitListItem.tscn" id="2_ygmth"]
+[ext_resource type="PackedScene" uid="uid://boy0et45db4d8" path="res://ui/character/CharacterSheet.tscn" id="3_gm3o6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aqxem"]
+bg_color = Color(0.2, 0.2, 0.2, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4, 0.4, 0.4, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="Theme" id="Theme_gsd41"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t52f5"]
+bg_color = Color(0.2, 0.2, 0.2, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4, 0.4, 0.4, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="ArmyRosterUI" type="Control"]
+custom_minimum_size = Vector2(1080, 1080)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+script = ExtResource("1_c68ny")
+unit_item_scene = ExtResource("2_ygmth")
+character_sheet_scene = ExtResource("3_gm3o6")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.1, 0.1, 0.1, 0.8)
+
+[node name="MainContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+theme_override_constants/separation = 15
+
+[node name="HeaderContainer" type="HBoxContainer" parent="MainContainer"]
+layout_mode = 2
+theme = ExtResource("1_gsd41")
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="MainContainer/HeaderContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
+text = "Army Roster"
+
+[node name="CloseButton" type="Button" parent="MainContainer/HeaderContainer"]
+layout_mode = 2
+text = "Close"
+
+[node name="ContentContainer" type="HBoxContainer" parent="MainContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="RosterPanel" type="Panel" parent="MainContainer/ContentContainer"]
+custom_minimum_size = Vector2(450, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_aqxem")
+
+[node name="RosterContainer" type="VBoxContainer" parent="MainContainer/ContentContainer/RosterPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+theme_override_constants/separation = 10
+
+[node name="RosterHeader" type="Label" parent="MainContainer/ContentContainer/RosterPanel/RosterContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_c68ny")
+theme_override_font_sizes/font_size = 18
+text = "Your Control"
+
+[node name="FilterContainer" type="HBoxContainer" parent="MainContainer/ContentContainer/RosterPanel/RosterContainer"]
+layout_mode = 2
+theme = SubResource("Theme_gsd41")
+theme_override_constants/separation = 5
+
+[node name="ShowAllButton" type="Button" parent="MainContainer/ContentContainer/RosterPanel/RosterContainer/FilterContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_cvj3c")
+text = "All Units"
+
+[node name="ShowAliveButton" type="Button" parent="MainContainer/ContentContainer/RosterPanel/RosterContainer/FilterContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_cvj3c")
+text = "Alive"
+
+[node name="ShowDeadButton" type="Button" parent="MainContainer/ContentContainer/RosterPanel/RosterContainer/FilterContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_cvj3c")
+text = "Dead"
+
+[node name="RosterScrollContainer" type="ScrollContainer" parent="MainContainer/ContentContainer/RosterPanel/RosterContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+draw_focus_border = true
+horizontal_scroll_mode = 0
+
+[node name="UnitListContainer" type="VBoxContainer" parent="MainContainer/ContentContainer/RosterPanel/RosterContainer/RosterScrollContainer"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="CharacterSheetContainer" type="Panel" parent="MainContainer/ContentContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_t52f5")
+
+[node name="CharacterSheetContent" type="Control" parent="MainContainer/ContentContainer/CharacterSheetContainer"]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0

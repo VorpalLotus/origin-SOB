@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://1af2ju4rueqq"
+path="res://.godot/imported/Pyro Flow.mp3-0e746c3022ec467f4450f17078ac5aba.mp3str"
+
+[deps]
+
+source_file="res://Artworkandresorces/Sounds/MusicBG/Pyro Flow.mp3"
+dest_files=["res://.godot/imported/Pyro Flow.mp3-0e746c3022ec467f4450f17078ac5aba.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

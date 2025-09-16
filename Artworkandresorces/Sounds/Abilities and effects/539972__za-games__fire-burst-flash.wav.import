@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://6373wjy20jrd"
+path="res://.godot/imported/539972__za-games__fire-burst-flash.wav-ad00a5587be7c54ee5d554c55554643e.sample"
+
+[deps]
+
+source_file="res://Artworkandresorces/Sounds/Abilities and effects/539972__za-games__fire-burst-flash.wav"
+dest_files=["res://.godot/imported/539972__za-games__fire-burst-flash.wav-ad00a5587be7c54ee5d554c55554643e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

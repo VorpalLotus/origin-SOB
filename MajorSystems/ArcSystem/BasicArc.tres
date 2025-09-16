@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="SimpleArcResource" load_steps=4 format=3 uid="uid://byvyqa4hc3clo"]
+
+[ext_resource type="Script" uid="uid://bm3fdqp2tngay" path="res://MajorSystems/ArcSystem/SimpleArcResource.gd" id="1_4vu18"]
+[ext_resource type="Script" uid="uid://7lb2bwcgmjtb" path="res://MajorSystems/ArcSystem/SimpleStepResource.gd" id="2_djlvx"]
+[ext_resource type="Resource" uid="uid://c30dpuvh1ryw2" path="res://MajorSystems/ArcSystem/BasicArcStepBattle.tres" id="3_pj0so"]
+
+[resource]
+script = ExtResource("1_4vu18")
+arc_id = "TestArc"
+arc_name = "TestArc"
+description = "testing arc system"
+is_starter_arc = true
+required_completed_arcs = Array[String]([])
+unlock_message = ""
+steps = Array[ExtResource("2_djlvx")]([ExtResource("3_pj0so"), null])
+reward_units = Array[String]([])
+unlocks_arcs = Array[String]([])
+display_color = Color(1, 1, 1, 1)
+estimated_battles = 1
+difficulty_stars = 1
+metadata/_custom_type_script = "uid://bm3fdqp2tngay"

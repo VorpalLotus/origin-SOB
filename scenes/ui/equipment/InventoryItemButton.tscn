@@ -1,0 +1,60 @@
+[gd_scene load_steps=3 format=3 uid="uid://b1hp7rh68f4gy"]
+
+[ext_resource type="Script" uid="uid://cesoyh2ebxga6" path="res://Scripts/UI/equipment/InventoryItemButton.gd" id="1_0nam6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_avvml"]
+bg_color = Color(0.25, 0.25, 0.3, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4, 0.4, 0.5, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="InventoryItemButton" type="Button"]
+custom_minimum_size = Vector2(64, 128)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1792.0
+offset_bottom = -952.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_avvml")
+script = ExtResource("1_0nam6")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(64, 128)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = -5.0
+
+[node name="ItemIcon" type="TextureRect" parent="HBoxContainer"]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 5
+
+[node name="ItemInfo" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="NameLabel" type="Label" parent="HBoxContainer/ItemInfo"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Item Name"
+autowrap_mode = 3
+
+[node name="StatsLabel" type="Label" parent="HBoxContainer/ItemInfo"]
+modulate = Color(0.8, 0.8, 0.8, 1)
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "Power +5, Defense +3"
+autowrap_mode = 3

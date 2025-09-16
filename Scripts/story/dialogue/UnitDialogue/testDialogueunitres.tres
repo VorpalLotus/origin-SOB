@@ -1,0 +1,98 @@
+[gd_resource type="Resource" script_class="UnitDialogueResource" load_steps=8 format=3 uid="uid://cx5tkqem1pju5"]
+
+[ext_resource type="Script" uid="uid://bl7dtgbjjbvij" path="res://Scripts/story/dialogue/UnitDialogue/UnitDialogueOptionResource.gd" id="1_i868e"]
+[ext_resource type="Resource" uid="uid://c38fmtuhf7fkl" path="res://Scripts/story/dialogue/UnitDialogue/UnitDialogueOptionTest.tres" id="2_s6o4f"]
+[ext_resource type="Script" uid="uid://btg1mxbysmdml" path="res://Scripts/story/dialogue/UnitDialogue/UnitDialogueResourse.gd" id="2_up8jl"]
+[ext_resource type="SpriteFrames" uid="uid://dtcvoip6eb0iu" path="res://Artworkandresorces/animatedSprites/testingFrames.tres" id="3_qm8gn"]
+
+[sub_resource type="Resource" id="Resource_s6o4f"]
+script = ExtResource("1_i868e")
+option_text = ""
+response_text = "ok"
+option_type = "info"
+always_available = true
+require_completed_arc = ""
+require_multiple_arcs = Array[String]([])
+require_any_arc = Array[String]([])
+require_highest_bond_level = 0
+require_event_completed = ""
+require_story_flag = ""
+require_story_flag_value = null
+require_item = ""
+require_any_items = Array[String]([])
+require_choice_points = {}
+unlock_id = ""
+unlock_message = ""
+unlock_type = "none"
+alternative_text = ""
+use_alternative_if_arc = ""
+use_alternative_if_flag = ""
+alternative_response = ""
+use_alt_response_if_arc = ""
+use_alt_response_if_flag = ""
+metadata/_custom_type_script = "uid://bl7dtgbjjbvij"
+
+[sub_resource type="Resource" id="Resource_2hele"]
+script = ExtResource("1_i868e")
+option_text = ""
+response_text = "test"
+option_type = "info"
+always_available = true
+require_completed_arc = ""
+require_multiple_arcs = Array[String]([])
+require_any_arc = Array[String]([])
+require_highest_bond_level = 0
+require_event_completed = ""
+require_story_flag = ""
+require_story_flag_value = null
+require_item = ""
+require_any_items = Array[String]([])
+require_choice_points = {}
+unlock_id = ""
+unlock_message = ""
+unlock_type = "none"
+alternative_text = ""
+use_alternative_if_arc = ""
+use_alternative_if_flag = ""
+alternative_response = ""
+use_alt_response_if_arc = ""
+use_alt_response_if_flag = ""
+metadata/_custom_type_script = "uid://bl7dtgbjjbvij"
+
+[sub_resource type="Resource" id="Resource_h0n2w"]
+script = ExtResource("1_i868e")
+option_text = ""
+response_text = "yep"
+option_type = "unlock"
+always_available = true
+require_completed_arc = ""
+require_multiple_arcs = Array[String]([])
+require_any_arc = Array[String]([])
+require_highest_bond_level = 0
+require_event_completed = ""
+require_story_flag = ""
+require_story_flag_value = null
+require_item = ""
+require_any_items = Array[String]([])
+require_choice_points = {}
+unlock_id = ""
+unlock_message = ""
+unlock_type = "none"
+alternative_text = ""
+use_alternative_if_arc = ""
+use_alternative_if_flag = ""
+alternative_response = ""
+use_alt_response_if_arc = ""
+use_alt_response_if_flag = ""
+metadata/_custom_type_script = "uid://bl7dtgbjjbvij"
+
+[resource]
+script = ExtResource("2_up8jl")
+dialogue_id = "MaleDragon"
+character_name = "MaleDragon"
+greeting_text = "HI test Dialogue"
+character_portrait = ExtResource("3_qm8gn")
+dialogue_color = Color(0, 0, 0, 1)
+backstory_text = "backstoy do i need this?"
+base_options = Array[ExtResource("1_i868e")]([ExtResource("2_s6o4f"), SubResource("Resource_s6o4f"), SubResource("Resource_2hele"), SubResource("Resource_h0n2w")])
+metadata/_custom_type_script = "uid://btg1mxbysmdml"

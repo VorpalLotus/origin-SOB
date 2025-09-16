@@ -1,0 +1,77 @@
+[gd_resource type="Resource" script_class="PassiveAbility" load_steps=5 format=3 uid="uid://npgiyh4yvsnk"]
+
+[ext_resource type="Texture2D" uid="uid://bg2s7gwd5yeam" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/Creator.png" id="1_16eps"]
+[ext_resource type="Script" uid="uid://22cccuxgfu6t" path="res://MajorSystems/Statsstuff/StatBonus.gd" id="1_w1tki"]
+[ext_resource type="Script" uid="uid://l6xmvom2diwo" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/PassiveAbilities.gd" id="2_16eps"]
+
+[sub_resource type="Resource" id="Resource_w1tki"]
+script = ExtResource("1_w1tki")
+stat_key = 6
+value = 1.0
+modifier_type = 0
+description = ""
+is_conditional = false
+condition_description = ""
+metadata/_custom_type_script = "uid://22cccuxgfu6t"
+
+[resource]
+script = ExtResource("2_16eps")
+ability_name = "Speed_Stack_1"
+ability_id = "Speed_Stack_1"
+description = "stacks speed by 1 every turn up to 5 turns"
+icon = ExtResource("1_16eps")
+version = 1
+apply_on_combat_start = false
+apply_each_turn = true
+turns_applied_for = 3
+stat_bonuses = Array[ExtResource("1_w1tki")]([SubResource("Resource_w1tki")])
+allow_stat_stacking = true
+stat_stack_behavior = 0
+has_regeneration = false
+regen_amount = 0
+regen_type = 0
+regen_triggers = Array[int]([0])
+movement_bonus = 0
+action_bonus = 0
+prevents_death = false
+death_prevention_threshold = 1
+death_prevention_uses = 1
+special_effects = Array[Dictionary]([])
+modifier_effects = Array[Dictionary]([])
+tags = Array[String]([])
+requires_tags = Array[String](["Chelsey"])
+forbids_tags = Array[String]([])
+slot_type = "general"
+is_unique = false
+exclusive_with = Array[String]([])
+required_with = Array[String]([])
+availability_type = "Learned"
+availability_data = {}
+has_unlock_requirements = false
+required_level = 1
+required_abilities = Array[String]([])
+required_stats = {}
+ui_color = Color(1, 1, 1, 1)
+show_in_status = true
+status_immunities = Array[int]([])
+status_resistances = Array[int]([])
+status_resistance_values = Array[float]([])
+physical_protection = 0
+physical_resistance_value = 0.5
+magic_protection = 0
+magic_resistance_value = 0.5
+true_protection = 0
+true_resistance_value = 0.5
+void_protection = 0
+void_resistance_value = 0.5
+bloodline_protection = 0
+bloodline_resistance_value = 0.5
+has_conditions = false
+condition_type = ""
+condition_value = null
+is_disabled = false
+disable_reason = ""
+balance_notes = ""
+debug_logging = false
+test_only = false
+metadata/_custom_type_script = "uid://l6xmvom2diwo"

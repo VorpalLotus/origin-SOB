@@ -1,0 +1,6 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://cxki7mo217tcp"]
+
+[ext_resource type="Texture2D" uid="uid://e4n4es62ql83" path="res://Artworkandresorces/Effect and FX Pixel/Icons.png" id="1_vsjp6"]
+
+[resource]
+atlas = ExtResource("1_vsjp6")

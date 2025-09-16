@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BloodlineData" load_steps=3 format=3 uid="uid://dkdf6gp2yc0t3"]
+
+[ext_resource type="Script" uid="uid://bne1fkqbqy7sq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlines.gd" id="1_u0tke"]
+[ext_resource type="Texture2D" uid="uid://g37bslpgvv5c" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/Kalixis.png" id="2_pm4s0"]
+
+[resource]
+script = ExtResource("1_u0tke")
+name = "Kalixis"
+bloodline_id = "Kalixis"
+description = "The Kalixis bloodline is rooted in selfhood, identity, and transformation. Their power shapes the inner truth, manifesting through masks, revelations, and the refusal to be defined by others."
+symbol = ExtResource("2_pm4s0")
+shared_resources = Array[Resource]([])
+metadata/_custom_type_script = "uid://bne1fkqbqy7sq"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="MerchantInventoryTier" load_steps=6 format=3 uid="uid://bqrjti3jwbaw"]
+
+[ext_resource type="Script" uid="uid://2iifppxj1jro" path="res://MajorSystems/UnitSystems/BloodItemandItems/Blooditemsingame/AbilityBooks.gd" id="1_0avk0"]
+[ext_resource type="Script" uid="uid://dqhl1gc2ydi" path="res://MajorSystems/UnitSystems/BloodItemandItems/ItemDataAcessory.gd" id="2_x587p"]
+[ext_resource type="Script" uid="uid://bnni7um0kobqd" path="res://MajorSystems/UnitSystems/BloodItemandItems/BloodItems.gd" id="3_fbifi"]
+[ext_resource type="Script" uid="uid://poaosc58nwjm" path="res://Scripts/story/dialogue/Merchents/MerchantInventoryTier.gd" id="4_t760y"]
+[ext_resource type="Resource" uid="uid://blcef4rchmqm1" path="res://MajorSystems/UnitSystems/BloodItemandItems/Blooditemsingame/BasicBloodItemVark.tres" id="4_x587p"]
+
+[resource]
+script = ExtResource("4_t760y")
+tier_name = "first merchent"
+available_blood_items = Array[ExtResource("3_fbifi")]([ExtResource("4_x587p")])
+available_ability_books = Array[ExtResource("1_0avk0")]([])
+available_accessories = Array[ExtResource("2_x587p")]([])
+additional_item_ids = Array[String]([])
+tier_description = ""
+unlock_message = ""
+metadata/_custom_type_script = "uid://poaosc58nwjm"

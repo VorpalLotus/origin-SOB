@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cdyto5b1o4jql"]
+
+[ext_resource type="Script" uid="uid://b6i6en08our88" path="res://MajorSystems/Systems/BattleCoordinator.gd" id="1_m3dj8"]
+
+[node name="BattleCoordinator" type="Node"]
+script = ExtResource("1_m3dj8")

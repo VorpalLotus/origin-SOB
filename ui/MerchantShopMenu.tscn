@@ -1,0 +1,158 @@
+[gd_scene load_steps=2 format=3 uid="uid://d1luxqv4bn4xg"]
+
+[ext_resource type="Script" uid="uid://cuqfvnqyit4d7" path="res://Scripts/story/dialogue/Merchents/MerchantShop.gd" id="1_jjub3"]
+
+[node name="MerchantShopMenu" type="Control" node_paths=PackedStringArray("shop_panel", "header_container", "content_container", "footer_container", "merchant_name_label", "tier_name_label", "currency_label", "mode_toggle_button", "close_button", "item_grid_container", "selected_item_panel", "selected_item_info", "action_button", "price_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jjub3")
+shop_panel = NodePath("ShopPanel")
+header_container = NodePath("ShopPanel/VBoxContainer/HeaderContainer")
+content_container = NodePath("ShopPanel/VBoxContainer")
+footer_container = NodePath("ShopPanel/VBoxContainer/FooterContainer")
+merchant_name_label = NodePath("ShopPanel/VBoxContainer/HeaderContainer/MerchantNameLabel")
+tier_name_label = NodePath("ShopPanel/VBoxContainer/HeaderContainer/TierNameLabel")
+currency_label = NodePath("ShopPanel/VBoxContainer/FooterContainer/CurrencyLabel")
+mode_toggle_button = NodePath("ShopPanel/VBoxContainer/HeaderContainer/modetogglebutton")
+close_button = NodePath("ShopPanel/VBoxContainer/HeaderContainer/CloseButton")
+item_grid_container = NodePath("ShopPanel/VBoxContainer/MainContent/ItemsPanel/VBoxContainer/ScrollContainer/ItemGridContainer")
+selected_item_panel = NodePath("ShopPanel/VBoxContainer/MainContent/ItemsPanel/VBoxContainer/ScrollContainer")
+selected_item_info = NodePath("ShopPanel/VBoxContainer/MainContent/InfoPanel/VBoxContainer/SelectedItemInfo")
+action_button = NodePath("ShopPanel/VBoxContainer/MainContent/InfoPanel/VBoxContainer/PurchaseButton")
+price_label = NodePath("ShopPanel/VBoxContainer/FooterContainer/CurrencyLabel")
+items_per_row = 10
+
+[node name="ShopPanel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -696.0
+offset_top = -356.0
+offset_right = 304.0
+offset_bottom = 344.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 10
+
+[node name="HeaderContainer" type="HBoxContainer" parent="ShopPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="MerchantNameLabel" type="Label" parent="ShopPanel/VBoxContainer/HeaderContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Merchant Shop"
+
+[node name="HSeparator" type="HSeparator" parent="ShopPanel/VBoxContainer/HeaderContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TierNameLabel" type="Label" parent="ShopPanel/VBoxContainer/HeaderContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Shop Tier"
+horizontal_alignment = 1
+
+[node name="CloseButton" type="Button" parent="ShopPanel/VBoxContainer/HeaderContainer"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "✕"
+
+[node name="modetogglebutton" type="Button" parent="ShopPanel/VBoxContainer/HeaderContainer"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="ShopPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="MainContent" type="HBoxContainer" parent="ShopPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="ItemsPanel" type="Panel" parent="ShopPanel/VBoxContainer/MainContent"]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopPanel/VBoxContainer/MainContent/ItemsPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 10
+
+[node name="ItemsLabel" type="Label" parent="ShopPanel/VBoxContainer/MainContent/ItemsPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Available Items"
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="Panel" parent="ShopPanel/VBoxContainer/MainContent/ItemsPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ItemGridContainer" type="GridContainer" parent="ShopPanel/VBoxContainer/MainContent/ItemsPanel/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 4
+
+[node name="InfoPanel" type="Panel" parent="ShopPanel/VBoxContainer/MainContent"]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ShopPanel/VBoxContainer/MainContent/InfoPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 15
+
+[node name="InfoLabel" type="Label" parent="ShopPanel/VBoxContainer/MainContent/InfoPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Item Details"
+horizontal_alignment = 1
+
+[node name="SelectedItemInfo" type="RichTextLabel" parent="ShopPanel/VBoxContainer/MainContent/InfoPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = true
+text = "Select an item to view details"
+fit_content = true
+scroll_active = false
+
+[node name="PurchaseButton" type="Button" parent="ShopPanel/VBoxContainer/MainContent/InfoPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+disabled = true
+text = "Purchase"
+
+[node name="FooterContainer" type="HBoxContainer" parent="ShopPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="CurrencyLabel" type="Label" parent="ShopPanel/VBoxContainer/FooterContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Divinity: 0"
+
+[node name="ActionButton" type="Button" parent="ShopPanel/VBoxContainer/FooterContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HSeparator" type="HSeparator" parent="ShopPanel/VBoxContainer/FooterContainer"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2

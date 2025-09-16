@@ -1,0 +1,106 @@
+[gd_scene load_steps=2 format=3 uid="uid://b823oadu7d2lf"]
+
+[ext_resource type="Script" uid="uid://5t4naeslynwl" path="res://scenes/ui/scion_menu.gd" id="1_yoljq"]
+
+[node name="ScionMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_yoljq")
+
+[node name="HSplitContainer" type="HSplitContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+split_offset = 400
+
+[node name="LeftPanel" type="VBoxContainer" parent="HSplitContainer"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+
+[node name="ScionInfo" type="VBoxContainer" parent="HSplitContainer/LeftPanel"]
+layout_mode = 2
+
+[node name="ScionNameLabel" type="Label" parent="HSplitContainer/LeftPanel/ScionInfo"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Scion Name"
+horizontal_alignment = 1
+
+[node name="PortraitContainer" type="CenterContainer" parent="HSplitContainer/LeftPanel/ScionInfo"]
+custom_minimum_size = Vector2(0, 220)
+layout_mode = 2
+
+[node name="ScionPortrait" type="TextureRect" parent="HSplitContainer/LeftPanel/ScionInfo/PortraitContainer"]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+expand_mode = 3
+stretch_mode = 5
+
+[node name="ScionDetailsLabel" type="RichTextLabel" parent="HSplitContainer/LeftPanel/ScionInfo"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+text = "Scion details will appear here..."
+fit_content = true
+
+[node name="CloseButton" type="Button" parent="HSplitContainer/LeftPanel"]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+text = "Close"
+
+[node name="RightPanel" type="VBoxContainer" parent="HSplitContainer"]
+layout_mode = 2
+
+[node name="ChoicePanel" type="Panel" parent="HSplitContainer/RightPanel"]
+custom_minimum_size = Vector2(0, 350)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HSplitContainer/RightPanel/ChoicePanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 10
+
+[node name="ChoiceTitleLabel" type="Label" parent="HSplitContainer/RightPanel/ChoicePanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Choose Your Path"
+horizontal_alignment = 1
+
+[node name="ChoiceDescriptionLabel" type="RichTextLabel" parent="HSplitContainer/RightPanel/ChoicePanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 2
+text = "The dyonic choice description will appear here..."
+fit_content = true
+
+[node name="ChoiceButtons" type="HBoxContainer" parent="HSplitContainer/RightPanel/ChoicePanel/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="FateButton" type="Button" parent="HSplitContainer/RightPanel/ChoicePanel/VBoxContainer/ChoiceButtons"]
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Choose Fate"
+
+[node name="BloodlineButton" type="Button" parent="HSplitContainer/RightPanel/ChoicePanel/VBoxContainer/ChoiceButtons"]
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Choose Bloodline"
+
+[node name="StatusPanel" type="Panel" parent="HSplitContainer/RightPanel"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+
+[node name="StatusLabel" type="RichTextLabel" parent="HSplitContainer/RightPanel/StatusPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "Scion status information will appear here..."
+fit_content = true

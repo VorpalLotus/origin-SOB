@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b2cgq48mgxhlg"]
+
+[ext_resource type="Script" uid="uid://22lq66jwqdjr" path="res://MajorSystems/UISystems/Settings/UIRootSettings.gd" id="1_7i3v1"]
+
+[node name="UiRootSettings" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_7i3v1")

@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="ActiveAbility" load_steps=4 format=3 uid="uid://mf2dgvgf61st"]
+
+[ext_resource type="Texture2D" uid="uid://ci21jkgcd1mfp" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/Vark.png" id="1_ahybu"]
+[ext_resource type="Script" uid="uid://cprukykm0sdgi" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/Subsystemsofthecomponents/Abilities/ActiveAbility.gd" id="1_vnfjb"]
+[ext_resource type="Script" uid="uid://oldsqwa0xu2j" path="res://MajorSystems/UnitSystems/StatusEffectsSystem/StatuseffectApplication.gd" id="2_ahybu"]
+
+[resource]
+script = ExtResource("1_vnfjb")
+name = "Vark Blast"
+ability_id = "Vark_Blast"
+description = ""
+icon = ExtResource("1_ahybu")
+animation_name = &"default"
+anim_tint = Color(1, 1, 1, 1)
+anim_fps = 12.0
+crit_anim_tint = Color(1, 1, 1, 1)
+crit_anim_fps = 16.0
+target_type = "single"
+max_targets = 3
+min_targets = 1
+can_target_same_unit = false
+requires_all_targets = false
+has_range_limit = true
+max_range = 1
+min_range = 0
+range_type = "melee"
+ui_category = "attack"
+uses_per_battle = -1
+costs_health = false
+health_cost = 0
+deals_damage = false
+base_damage = 0
+attack_stat = "power"
+defense_stat = "defense"
+damage_type = "physical"
+scaling_factor = 1.0
+ignore_defense = false
+crit_chance = 0.05
+triggers_counter_attack = false
+counter_attack_description = "Triggers a counter attack from the target"
+provides_healing = false
+healing_amount = 0
+healing_stat = "magica"
+healing_scaling_factor = 1.0
+applies_status_effects = false
+status_effects = Array[ExtResource("2_ahybu")]([])
+availability_data = {
+"bloodline": false,
+"learned": true,
+"starting": true
+}
+metadata/_custom_type_script = "uid://cprukykm0sdgi"

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cyialja66m2f"
+path="res://.godot/imported/Thud.wav-db70b2f3d202a7663ea9c770b032c33a.sample"
+
+[deps]
+
+source_file="res://Artworkandresorces/Sounds/Abilities and effects/Thud.wav"
+dest_files=["res://.godot/imported/Thud.wav-db70b2f3d202a7663ea9c770b032c33a.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

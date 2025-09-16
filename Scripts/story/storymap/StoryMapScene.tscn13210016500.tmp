@@ -1,0 +1,265 @@
+[gd_scene load_steps=12 format=3 uid="uid://bo16i0nndgwb4"]
+
+[ext_resource type="Script" uid="uid://dbxabos1kv5lh" path="res://Scripts/story/storymap/story_map_scene.gd" id="1_8hadc"]
+[ext_resource type="Script" uid="uid://4b4bxxrvq02o" path="res://Scripts/story/storymap/StoryMapUIController.gd" id="1_figm8"]
+[ext_resource type="Script" uid="uid://beexupki302l6" path="res://Scripts/story/storymap/StoryMapPlaceHolder.gd" id="2_6il8t"]
+[ext_resource type="SpriteFrames" uid="uid://w5d7phha58pq" path="res://Artworkandresorces/animatedSprites/testingFrameIceWitch.tres" id="3_2mni1"]
+[ext_resource type="Script" uid="uid://gn8mt8wxiyy5" path="res://Scripts/story/dialogue/Messengers/MessengerDialogueSystem.gd" id="3_5biys"]
+[ext_resource type="Script" uid="uid://3ntbqnwykimc" path="res://Scripts/story/dialogue/Merchents/MerchentDialogueSystem.gd" id="3_ah0ma"]
+[ext_resource type="Script" uid="uid://ftutw8ylfft1" path="res://Scripts/story/storymap/dialogue_panel.gd" id="3_x1yw1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_15dng"]
+size = Vector2(264, 264)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vnram"]
+size = Vector2(264, 264)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fxmvk"]
+size = Vector2(264, 264)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3u21o"]
+size = Vector2(768, 768)
+
+[node name="StoryMapScene" type="Node2D"]
+script = ExtResource("1_8hadc")
+
+[node name="Background" type="Sprite2D" parent="."]
+
+[node name="StoryMapUIController" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_figm8")
+
+[node name="MapViewPanel" type="Control" parent="StoryMapUIController"]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="MapBackground" type="TextureRect" parent="StoryMapUIController/MapViewPanel"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+stretch_mode = 5
+
+[node name="DialoguePanel" type="Control" parent="StoryMapUIController"]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("3_x1yw1")
+
+[node name="DialogueBackground" type="NinePatchRect" parent="StoryMapUIController/DialoguePanel"]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -200.0
+offset_right = 300.0
+offset_bottom = 200.0
+
+[node name="CharacterName" type="Label" parent="StoryMapUIController/DialoguePanel/DialogueBackground"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 20.0
+offset_bottom = 10.0
+theme_override_font_sizes/font_size = 24
+text = "Character Name"
+
+[node name="CharacterPortrait" type="TextureRect" parent="StoryMapUIController/DialoguePanel/DialogueBackground"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 40.0
+offset_right = 100.0
+offset_bottom = 120.0
+stretch_mode = 5
+
+[node name="DialogueText" type="RichTextLabel" parent="StoryMapUIController/DialoguePanel/DialogueBackground"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 40.0
+offset_right = 580.0
+offset_bottom = 160.0
+text = "Dialogue text will appear here..."
+fit_content = true
+
+[node name="OptionsContainer" type="VBoxContainer" parent="StoryMapUIController/DialoguePanel/DialogueBackground"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 180.0
+offset_right = 580.0
+offset_bottom = 340.0
+
+[node name="CloseButton" type="Button" parent="StoryMapUIController/DialoguePanel/DialogueBackground"]
+layout_mode = 0
+offset_left = 520.0
+offset_top = 360.0
+offset_right = 580.0
+offset_bottom = 391.0
+text = "Close"
+
+[node name="CharacterInfoPanel" type="Control" parent="StoryMapUIController"]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="InfoBackground" type="NinePatchRect" parent="StoryMapUIController/CharacterInfoPanel"]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -150.0
+offset_right = 200.0
+offset_bottom = 150.0
+
+[node name="InfoName" type="Label" parent="StoryMapUIController/CharacterInfoPanel/InfoBackground"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 20.0
+offset_bottom = 10.0
+theme_override_font_sizes/font_size = 20
+text = "Character Info"
+
+[node name="InfoPortrait" type="TextureRect" parent="StoryMapUIController/CharacterInfoPanel/InfoBackground"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 40.0
+offset_right = 120.0
+offset_bottom = 140.0
+stretch_mode = 5
+
+[node name="InfoDescription" type="RichTextLabel" parent="StoryMapUIController/CharacterInfoPanel/InfoBackground"]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 40.0
+offset_right = 380.0
+offset_bottom = 240.0
+text = "Character description and details..."
+fit_content = true
+
+[node name="InfoCloseButton" type="Button" parent="StoryMapUIController/CharacterInfoPanel/InfoBackground"]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 260.0
+offset_right = 380.0
+offset_bottom = 291.0
+text = "Close"
+
+[node name="Characters" type="Node2D" parent="."]
+
+[node name="Messenger_beyond" type="Area2D" parent="Characters"]
+position = Vector2(180, 141)
+script = ExtResource("2_6il8t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Characters/Messenger_beyond"]
+shape = SubResource("RectangleShape2D_15dng")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/Messenger_beyond"]
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("3_2mni1")
+animation = &"new_animation"
+autoplay = "new_animation"
+
+[node name="HoverEffect" type="AnimationPlayer" parent="Characters/Messenger_beyond"]
+
+[node name="AvailabilityIndicator" type="AnimatedSprite2D" parent="Characters/Messenger_beyond"]
+position = Vector2(20, -20)
+scale = Vector2(0.5, 0.5)
+
+[node name="Unit_FoxGirl" type="Area2D" parent="Characters"]
+position = Vector2(494, 140)
+script = ExtResource("2_6il8t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Characters/Unit_FoxGirl"]
+shape = SubResource("RectangleShape2D_vnram")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/Unit_FoxGirl"]
+
+[node name="HoverEffect" type="AnimationPlayer" parent="Characters/Unit_FoxGirl"]
+
+[node name="AvailabilityIndicator" type="AnimatedSprite2D" parent="Characters/Unit_FoxGirl"]
+position = Vector2(20, -20)
+scale = Vector2(0.5, 0.5)
+
+[node name="Unit_FoxGirl2" type="Area2D" parent="Characters"]
+position = Vector2(1592, 136)
+script = ExtResource("2_6il8t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Characters/Unit_FoxGirl2"]
+shape = SubResource("RectangleShape2D_vnram")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/Unit_FoxGirl2"]
+
+[node name="HoverEffect" type="AnimationPlayer" parent="Characters/Unit_FoxGirl2"]
+
+[node name="AvailabilityIndicator" type="AnimatedSprite2D" parent="Characters/Unit_FoxGirl2"]
+position = Vector2(20, -20)
+scale = Vector2(0.5, 0.5)
+
+[node name="Merchant_BloodCollector" type="Area2D" parent="Characters"]
+position = Vector2(180, 440)
+script = ExtResource("2_6il8t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Characters/Merchant_BloodCollector"]
+shape = SubResource("RectangleShape2D_fxmvk")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/Merchant_BloodCollector"]
+
+[node name="HoverEffect" type="AnimationPlayer" parent="Characters/Merchant_BloodCollector"]
+
+[node name="AvailabilityIndicator" type="AnimatedSprite2D" parent="Characters/Merchant_BloodCollector"]
+position = Vector2(20, -20)
+scale = Vector2(0.5, 0.5)
+
+[node name="Unit_MaleDragon" type="Area2D" parent="Characters"]
+position = Vector2(1019, 387)
+script = ExtResource("2_6il8t")
+placeholder_id = "MaleDragon"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Characters/Unit_MaleDragon"]
+shape = SubResource("RectangleShape2D_3u21o")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Characters/Unit_MaleDragon"]
+scale = Vector2(6, 6)
+sprite_frames = ExtResource("3_2mni1")
+animation = &"new_animation"
+autoplay = "new_animation"
+frame = 6
+frame_progress = 0.726396
+
+[node name="HoverEffect" type="AnimationPlayer" parent="Characters/Unit_MaleDragon"]
+
+[node name="AvailabilityIndicator" type="AnimatedSprite2D" parent="Characters/Unit_MaleDragon"]
+position = Vector2(20, -20)
+scale = Vector2(0.5, 0.5)
+
+[node name="DialogueSystems" type="Node" parent="."]
+
+[node name="MessengerDialogueSystem" type="Node" parent="DialogueSystems"]
+script = ExtResource("3_5biys")
+
+[node name="UnitDialogueSystem" type="Node" parent="DialogueSystems"]
+script = ExtResource("3_ah0ma")
+
+[node name="MerchantDialogueSystem" type="Node" parent="DialogueSystems"]
+script = ExtResource("3_ah0ma")
+
+[node name="CameraBounds" type="ColorRect" parent="."]
+visible = false
+show_behind_parent = true
+custom_minimum_size = Vector2(3000, 3000)
+offset_right = 3128.0
+offset_bottom = 2415.0
+color = Color(0.492467, 0.20449, 0.522152, 1)
+
+[node name="Camera2D" type="Camera2D" parent="."]

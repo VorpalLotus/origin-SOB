@@ -1,0 +1,86 @@
+[gd_scene load_steps=4 format=3 uid="uid://qtv57c0avir1"]
+
+[ext_resource type="Script" uid="uid://ftutw8ylfft1" path="res://Scripts/story/storymap/DialogueUI.gd" id="1_sd0pw"]
+[ext_resource type="Texture2D" uid="uid://l1fxreohepf6" path="res://Artworkandresorces/Tedd.png" id="2_ysedr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hvt32"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ysedr")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="DialogueUI" type="Control"]
+visible = false
+z_index = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_sd0pw")
+default_sprite_frames = SubResource("SpriteFrames_hvt32")
+
+[node name="overlay_background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -200.0
+offset_right = 300.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0867239, 0.162878, 0.243192, 1)
+
+[node name="DialoguePanel" type="Panel" parent="overlay_background"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -200.0
+offset_right = -300.0
+offset_bottom = -200.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DialogueContent" type="VBoxContainer" parent="overlay_background/DialoguePanel"]
+layout_mode = 1
+offset_right = 50.0
+offset_bottom = 262.0
+
+[node name="CharacterInfo" type="HBoxContainer" parent="overlay_background/DialoguePanel/DialogueContent"]
+layout_mode = 2
+
+[node name="character_portait" type="AnimatedSprite2D" parent="overlay_background/DialoguePanel/DialogueContent/CharacterInfo"]
+position = Vector2(472, 98)
+
+[node name="CharacterDetails" type="VBoxContainer" parent="overlay_background/DialoguePanel/DialogueContent/CharacterInfo"]
+layout_mode = 2
+
+[node name="Character_name_label" type="Label" parent="overlay_background/DialoguePanel/DialogueContent/CharacterInfo/CharacterDetails"]
+layout_mode = 2
+
+[node name="DialogueText" type="RichTextLabel" parent="overlay_background/DialoguePanel/DialogueContent"]
+layout_mode = 2
+text = "Dialogue text will appear here..."
+fit_content = true
+
+[node name="OptionsContainer" type="VBoxContainer" parent="overlay_background/DialoguePanel/DialogueContent"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="overlay_background/DialoguePanel/DialogueContent"]
+layout_mode = 2
+
+[node name="close_button" type="Button" parent="overlay_background/DialoguePanel/DialogueContent/VBoxContainer"]
+layout_mode = 2
+text = "?"

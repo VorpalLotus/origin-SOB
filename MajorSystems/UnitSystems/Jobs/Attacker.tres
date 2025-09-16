@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="JobData" load_steps=2 format=3 uid="uid://droyl3gu1kd2w"]
+
+[ext_resource type="Script" uid="uid://klllhvjuevmi" path="res://MajorSystems/UnitSystems/JobSystems/JobData.gd" id="1_cojcp"]
+
+[resource]
+script = ExtResource("1_cojcp")
+job_id = "Attacker"
+display_name = "Attacker"
+description = "High power"
+growth_rates = {
+0: 0.5,
+1: 1.0,
+2: 0.5,
+3: 0.3,
+4: 0.3,
+5: 0.5,
+6: 0.8,
+7: 0.1,
+8: 0.0
+}
+metadata/_custom_type_script = "uid://klllhvjuevmi"

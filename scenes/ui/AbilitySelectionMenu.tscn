@@ -1,0 +1,119 @@
+[gd_scene load_steps=2 format=3 uid="uid://cblgboheqtj85"]
+
+[ext_resource type="Script" uid="uid://c7so7vi74k8am" path="res://scenes/ui/ability_selection_menu.gd" id="1_wbobm"]
+
+[node name="AbilitySelectionMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_wbobm")
+
+[node name="HSplitContainer" type="HSplitContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+split_offset = 400
+
+[node name="LeftPanel" type="VBoxContainer" parent="HSplitContainer"]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+
+[node name="UnitInfo" type="VBoxContainer" parent="HSplitContainer/LeftPanel"]
+layout_mode = 2
+
+[node name="UnitNameLabel" type="Label" parent="HSplitContainer/LeftPanel/UnitInfo"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Unit Name"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="HSplitContainer/LeftPanel/UnitInfo"]
+layout_mode = 2
+
+[node name="ActiveAbilities" type="VBoxContainer" parent="HSplitContainer/LeftPanel"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HSplitContainer/LeftPanel/ActiveAbilities"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.678431, 0.847059, 0.901961, 1)
+theme_override_font_sizes/font_size = 14
+text = "Active Abilities (3 max)"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HSplitContainer/LeftPanel/ActiveAbilities"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+
+[node name="ActiveList" type="VBoxContainer" parent="HSplitContainer/LeftPanel/ActiveAbilities/ScrollContainer"]
+layout_mode = 2
+
+[node name="PassiveAbilities" type="VBoxContainer" parent="HSplitContainer/LeftPanel"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HSplitContainer/LeftPanel/PassiveAbilities"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.564706, 0.933333, 0.564706, 1)
+theme_override_font_sizes/font_size = 14
+text = "Passive Abilities (5 max)"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HSplitContainer/LeftPanel/PassiveAbilities"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+
+[node name="PassiveList" type="VBoxContainer" parent="HSplitContainer/LeftPanel/PassiveAbilities/ScrollContainer"]
+layout_mode = 2
+
+[node name="CloseButton" type="Button" parent="HSplitContainer/LeftPanel"]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+text = "Close"
+
+[node name="RightPanel" type="VBoxContainer" parent="HSplitContainer"]
+layout_mode = 2
+
+[node name="LearnedAbilities" type="VBoxContainer" parent="HSplitContainer/RightPanel"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HSplitContainer/RightPanel/LearnedAbilities"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "Learned Abilities"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HSplitContainer/RightPanel/LearnedAbilities"]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+
+[node name="LearnedList" type="VBoxContainer" parent="HSplitContainer/RightPanel/LearnedAbilities/ScrollContainer"]
+layout_mode = 2
+
+[node name="AbilityBooks" type="VBoxContainer" parent="HSplitContainer/RightPanel"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HSplitContainer/RightPanel/AbilityBooks"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "Ability Books"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HSplitContainer/RightPanel/AbilityBooks"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+
+[node name="BooksList" type="VBoxContainer" parent="HSplitContainer/RightPanel/AbilityBooks/ScrollContainer"]
+layout_mode = 2
+
+[node name="AbilityInfo" type="Panel" parent="HSplitContainer/RightPanel"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+
+[node name="AbilityInfoLabel" type="RichTextLabel" parent="HSplitContainer/RightPanel/AbilityInfo"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "Hover over an ability or book to see details"
+fit_content = true

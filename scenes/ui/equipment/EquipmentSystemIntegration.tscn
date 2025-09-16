@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dmn54bswg6v2j"]
+
+[node name="EquipmentSystemIntegration" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="ListContainerPlaceholder" type="Label" parent="."]
+modulate = Color(1, 1, 0, 1)
+layout_mode = 0
+text = "Add UnitEquipmentListContainer.tscn here"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuPlaceholder" type="Label" parent="."]
+modulate = Color(0, 1, 1, 1)
+layout_mode = 0
+offset_top = 30.0
+text = "Add UnitEquipmentMenu.tscn here"
+horizontal_alignment = 1
+vertical_alignment = 1

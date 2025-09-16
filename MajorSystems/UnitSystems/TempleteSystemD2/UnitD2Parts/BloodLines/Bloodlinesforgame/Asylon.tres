@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BloodlineData" load_steps=3 format=3 uid="uid://cpgdbngdu7vr5"]
+
+[ext_resource type="Script" uid="uid://bne1fkqbqy7sq" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlines.gd" id="1_ddhb8"]
+[ext_resource type="Texture2D" uid="uid://delc5jch2wd0r" path="res://MajorSystems/UnitSystems/TempleteSystemD2/UnitD2Parts/BloodLines/Bloodlinesforgame/Asylon.png" id="2_m4165"]
+
+[resource]
+script = ExtResource("1_ddhb8")
+name = "Asylon"
+bloodline_id = "Asylon"
+description = "The Asylon bloodline channels the drive for protection, stability, and guarded tradition. Their power manifests through barriers, memory wards, and ancestral bonds that anchor both people and places."
+symbol = ExtResource("2_m4165")
+shared_resources = Array[Resource]([])
+metadata/_custom_type_script = "uid://bne1fkqbqy7sq"

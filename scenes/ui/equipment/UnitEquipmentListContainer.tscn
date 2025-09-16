@@ -1,0 +1,73 @@
+[gd_scene load_steps=4 format=3 uid="uid://dwntdh3ohf1ur"]
+
+[ext_resource type="Script" uid="uid://v0kokikkclvb" path="res://Scripts/UI/equipment/UnitEquipmentListContainer.gd" id="1_ves2t"]
+[ext_resource type="PackedScene" uid="uid://coo2g5klxeudi" path="res://scenes/ui/equipment/UnitEquipmentListItem.tscn" id="2_nrqu3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3tl73"]
+bg_color = Color(0.15, 0.15, 0.2, 1)
+border_width_bottom = 2
+border_color = Color(0.3, 0.3, 0.4, 1)
+
+[node name="UnitEquipmentListContainer" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ves2t")
+unit_list_item_scene = ExtResource("2_nrqu3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="HeaderContainer" type="Panel" parent="VBoxContainer"]
+custom_minimum_size = Vector2(16, 60)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3tl73")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HeaderContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="StatusLabel" type="Label" parent="VBoxContainer/HeaderContainer/HBoxContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+text = "Loading units..."
+
+[node name="ButtonContainer" type="HBoxContainer" parent="VBoxContainer/HeaderContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="RefreshButton" type="Button" parent="VBoxContainer/HeaderContainer/HBoxContainer/ButtonContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Refresh"
+
+[node name="UnequipAllButton" type="Button" parent="VBoxContainer/HeaderContainer/HBoxContainer/ButtonContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Unequip All"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer"]
+custom_minimum_size = Vector2(600, 600)
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="UnitListContainer" type="VBoxContainer" parent="VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SimpleStepResource" load_steps=2 format=3 uid="uid://bxp34ibsgh7qq"]
+
+[ext_resource type="Script" uid="uid://7lb2bwcgmjtb" path="res://MajorSystems/ArcSystem/SimpleStepResource.gd" id="1_l7s16"]
+
+[resource]
+script = ExtResource("1_l7s16")
+step_type = "cutscene"
+step_id = "TestCutScene"
+display_name = "TestCut"
+recruit_units = Array[String]([])
+extra_data = {}
+metadata/_custom_type_script = "uid://7lb2bwcgmjtb"

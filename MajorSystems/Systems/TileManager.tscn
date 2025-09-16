@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://h0b5gep8uqid"]
+
+[ext_resource type="Script" uid="uid://c51e56p441jh3" path="res://MajorSystems/TilesandMovement/TileManager.gd" id="1_3ysmm"]
+
+[node name="TileManager" type="Node"]
+script = ExtResource("1_3ysmm")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dicnw0h8pgp40"
+path="res://.godot/imported/District Four.mp3-b21342a4b184b82a1757741f8dde5700.mp3str"
+
+[deps]
+
+source_file="res://Artworkandresorces/Sounds/MusicBG/District Four.mp3"
+dest_files=["res://.godot/imported/District Four.mp3-b21342a4b184b82a1757741f8dde5700.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
